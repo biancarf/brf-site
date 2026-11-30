@@ -90,6 +90,9 @@ nav a:hover{color:var(--blue)}
 .selo{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border-radius:99px;background:color-mix(in srgb,var(--ok) 14%,transparent);color:var(--ok)}
 .selo.breve{background:color-mix(in srgb,var(--violet) 14%,transparent);color:var(--violet)}
 .card ul{margin:0;padding-left:20px;color:var(--soft)}
+.video{margin-top:32px;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;align-items:center}
+.video video{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);background:#0d1322;box-shadow:0 24px 48px -28px rgba(10,20,50,.5)}
+.video ul{margin:12px 0 0;padding-left:20px;color:var(--soft)}
 /* recursos */
 .cinza{background:var(--panel)}
 .grade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:32px}
@@ -129,7 +132,7 @@ footer{background:var(--night);color:#9aa5c0;font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center}
 footer a{color:#c8d3f0}
 @media(max-width:900px){.grade{grid-template-columns:repeat(2,minmax(0,1fr))}.app{grid-template-columns:150px minmax(0,1fr)}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:760px){.abre .txt,.off,.tb,.sobre,.prod{grid-template-columns:minmax(0,1fr)}.abre .txt .acoes{justify-content:flex-start}.duas{grid-template-columns:minmax(0,1fr)}.passos{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.video,.abre .txt,.off,.tb,.sobre,.prod{grid-template-columns:minmax(0,1fr)}.abre .txt .acoes{justify-content:flex-start}.duas{grid-template-columns:minmax(0,1fr)}.passos{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.grade{grid-template-columns:minmax(0,1fr)}.app{grid-template-columns:minmax(0,1fr)}.lat{display:none}nav{gap:2px 14px}nav a{font-size:14px}.palco{background:linear-gradient(180deg,var(--bg) 0,var(--bg) 10%,var(--night) 10%)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style>
@@ -218,6 +221,17 @@ footer a{color:#c8d3f0}
   <div class="wrap">
     <h2>SortDeck: todos os seus discos, organizados e pesquisáveis</h2>
     <p class="lead" style="margin-top:12px">Escaneie os discos uma vez e encontre qualquer arquivo em segundos. Depois, organize em massa com pré-visualização e desfaça o que quiser.</p>
+    <div class="video">
+      <video controls preload="none" playsinline poster="videos/sortdeck-capa.jpg" aria-label="Vídeo de apresentação do SortDeck">
+        <source src="videos/sortdeck-apresentacao.mp4" type="video/mp4">
+        Seu navegador não reproduz vídeos. <a href="videos/sortdeck-apresentacao.mp4">Baixe o vídeo</a>.
+      </video>
+      <div>
+        <h3>Veja o SortDeck em 90 segundos</h3>
+        <p style="margin-top:8px;color:var(--soft)">Um passeio pelas telas da versão 1.2:</p>
+        <ul><li>Painel com todos os discos</li><li>Busca dentro dos documentos</li><li>Pasta por tipo e organização automática</li><li>Duplicados, mesclar, celular e backup</li></ul>
+      </div>
+    </div>
     <div class="grade" id="recursos"></div>
   </div>
 </section>
