@@ -120,6 +120,11 @@ nav a:hover{color:var(--blue)}
 .fluxo div span{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--violet);color:#fff;font-weight:800}
 .fluxo .seta{background:none;border:0;padding:0 0 0 22px;color:var(--soft);font-weight:500;font-size:14px}
 .destaque{border-left:4px solid var(--violet);padding:12px 16px;background:var(--panel);border-radius:0 10px 10px 0;margin-top:18px}
+.prints{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:32px}
+.prints figure{margin:0;display:grid;gap:8px}
+.prints img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);box-shadow:0 18px 36px -26px rgba(10,20,50,.5)}
+.prints figcaption{color:var(--soft);font-size:14.5px}
+.tb+.video{margin-top:44px}
 /* sobre e contato */
 .sobre{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
 .contato{display:grid;gap:12px}
@@ -132,7 +137,7 @@ footer{background:var(--night);color:#9aa5c0;font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center}
 footer a{color:#c8d3f0}
 @media(max-width:900px){.grade{grid-template-columns:repeat(2,minmax(0,1fr))}.app{grid-template-columns:150px minmax(0,1fr)}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:760px){.video,.abre .txt,.off,.tb,.sobre,.prod{grid-template-columns:minmax(0,1fr)}.abre .txt .acoes{justify-content:flex-start}.duas{grid-template-columns:minmax(0,1fr)}.passos{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.video,.abre .txt,.off,.tb,.sobre,.prod,.prints{grid-template-columns:minmax(0,1fr)}.abre .txt .acoes{justify-content:flex-start}.duas{grid-template-columns:minmax(0,1fr)}.passos{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.grade{grid-template-columns:minmax(0,1fr)}.app{grid-template-columns:minmax(0,1fr)}.lat{display:none}nav{gap:2px 14px}nav a{font-size:14px}.palco{background:linear-gradient(180deg,var(--bg) 0,var(--bg) 10%,var(--night) 10%)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style>
@@ -208,7 +213,7 @@ footer a{color:#c8d3f0}
         <div class="acoes"><a class="btn cheio" href="#sortdeck">Conhecer o SortDeck</a></div>
       </article>
       <article class="card">
-        <div class="cab"><svg viewBox="0 0 56 56" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b6ef5"/><stop offset="1" stop-color="#6d3df0"/></linearGradient></defs><rect width="56" height="56" rx="13" fill="url(#g)"/><path d="M12 38 C20 38 20 18 28 18 S36 34 44 22" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/><circle cx="12" cy="38" r="4" fill="#fff"/><circle cx="28" cy="18" r="4" fill="#fff"/><circle cx="44" cy="22" r="4" fill="#fff"/></svg><div><h3>TraceBed</h3><span class="selo breve">Em breve</span></div></div>
+        <div class="cab"><svg viewBox="0 0 56 56" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b6ef5"/><stop offset="1" stop-color="#6d3df0"/></linearGradient></defs><rect width="56" height="56" rx="13" fill="url(#g)"/><path d="M12 38 C20 38 20 18 28 18 S36 34 44 22" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/><circle cx="12" cy="38" r="4" fill="#fff"/><circle cx="28" cy="18" r="4" fill="#fff"/><circle cx="44" cy="22" r="4" fill="#fff"/></svg><div><h3>TraceBed</h3><span class="selo breve">Beta fechado</span></div></div>
         <p>Gera a documentação de testes a partir dos documentos do projeto: plano de teste, matriz de rastreabilidade, cenários, casos e dados de teste, com histórico de execuções e evidências.</p>
         <ul><li>Casos de teste em Gherkin (BDD)</li><li>Exportação para Jira/Xray (CSV) e Excel</li><li>O analista de QA valida e decide sempre</li></ul>
         <div class="acoes"><a class="btn vazio" href="#tracebed">Saber mais</a></div>
@@ -276,21 +281,53 @@ footer a{color:#c8d3f0}
 </section>
 
 <section class="band cinza" id="tracebed">
-  <div class="wrap tb">
-    <div>
-      <span class="selo breve">Em breve</span>
-      <h2 style="margin-top:12px">TraceBed: documentação de testes padronizada e rastreável</h2>
-      <p class="lead" style="margin-top:14px">Você adiciona os documentos iniciais do projeto, como análise de requisitos e de negócio, e o TraceBed gera a base da documentação de testes, organizada e pronta para revisão.</p>
-      <p class="destaque">A IA não substitui o papel do QA. O analista valida os casos, executa os testes, anexa as evidências e informa a versão testada. A ferramenta padroniza, organiza e registra tudo.</p>
+  <div class="wrap">
+    <div class="tb">
+      <div>
+        <span class="selo breve">Beta fechado e gratuito</span>
+        <h2 style="margin-top:12px">TraceBed: documentação de testes padronizada e rastreável</h2>
+        <p class="lead" style="margin-top:14px">Você adiciona os documentos iniciais do projeto, como análise de requisitos e de negócio, e o TraceBed gera a base da documentação de testes, organizada e pronta para revisão.</p>
+        <p class="destaque">A IA não substitui o papel do QA. O analista valida os casos, executa os testes, anexa as evidências e informa a versão testada. A ferramenta padroniza, organiza e registra tudo.</p>
+        <div class="acoes" style="margin-top:22px">
+          <a class="btn cheio" href="https://tracebed-bianca-qa.fly.dev/demo" target="_blank" rel="noopener">Ver a demonstração interativa</a>
+          <a class="btn vazio" href="https://tracebed-bianca-qa.fly.dev/portfolio" target="_blank" rel="noopener">Ver o portfólio</a>
+          <a class="btn vazio" href="#contato">Pedir acesso ao beta</a>
+        </div>
+      </div>
+      <div class="fluxo" aria-label="Fluxo do TraceBed">
+        <div><span>1</span>Documentos do projeto (requisitos e negócio)</div>
+        <div class="seta">↓ o TraceBed gera</div>
+        <div><span>2</span>Plano de teste e matriz de rastreabilidade (RTM)</div>
+        <div><span>3</span>Cenários, casos em Gherkin e dados de teste</div>
+        <div class="seta">↓ o QA executa</div>
+        <div><span>4</span>Execuções com versão, data e evidências</div>
+        <div><span>5</span>Exportação para Jira/Xray, Excel e relatório</div>
+      </div>
     </div>
-    <div class="fluxo" aria-label="Fluxo do TraceBed">
-      <div><span>1</span>Documentos do projeto (requisitos e negócio)</div>
-      <div class="seta">↓ o TraceBed gera</div>
-      <div><span>2</span>Plano de teste e matriz de rastreabilidade (RTM)</div>
-      <div><span>3</span>Cenários, casos em Gherkin e dados de teste</div>
-      <div class="seta">↓ o QA executa</div>
-      <div><span>4</span>Execuções com versão, data e evidências</div>
-      <div><span>5</span>Exportação para Jira/Xray, Excel e relatório</div>
+    <div class="video">
+      <video controls preload="none" playsinline poster="videos/tracebed-capa.jpg" aria-label="Vídeo de demonstração do TraceBed">
+        <source src="videos/tracebed-demo-curto.mp4" type="video/mp4">
+        Seu navegador não reproduz vídeos. <a href="videos/tracebed-demo-curto.mp4">Baixe o vídeo</a>.
+      </video>
+      <div>
+        <h3>Veja o TraceBed em menos de 2 minutos</h3>
+        <p style="margin-top:8px;color:var(--soft)">Do documento do projeto à rastreabilidade:</p>
+        <ul><li>Documentos de requisitos e de negócio como ponto de partida</li><li>RTM com cada requisito ligado a cenários e casos</li><li>Execução com versão, build e evidências</li><li>Exportação para Jira/Xray e Excel</li></ul>
+      </div>
+    </div>
+    <div class="grade">
+      <div class="rec"><h3>Rastreabilidade de ponta a ponta</h3><p>Cada requisito ligado a cenários e casos de teste, sempre no mesmo formato, com as lacunas de cobertura à vista.</p></div>
+      <div class="rec"><h3>Cenários com justificativa</h3><p>Cada cenário explica por que existe, o que facilita a revisão e mostra o raciocínio do teste.</p></div>
+      <div class="rec"><h3>Casos em Gherkin e dados de teste</h3><p>Casos em BDD prontos para revisar, com dados de teste e nível de detalhe ajustável.</p></div>
+      <div class="rec"><h3>Execução com evidências</h3><p>O analista executa, anexa as evidências e registra a versão, a build e a data de cada teste.</p></div>
+      <div class="rec"><h3>Integra com o seu fluxo</h3><p>Exporta CSV para Jira/Xray, Excel, relatório HTML e pacote Playwright (TypeScript); importa resultados em JUnit.</p></div>
+      <div class="rec"><h3>Gestão da qualidade</h3><p>Indicadores com meta, riscos, ações corretivas, usabilidade (heurísticas e SUS), relatórios de segurança e arquitetura da automação.</p></div>
+    </div>
+    <div class="prints">
+      <figure><img src="img/tracebed-cenarios.jpg" alt="Tela de cenários do TraceBed, com a coluna Por que este cenário" loading="lazy"><figcaption>Cenários com justificativa</figcaption></figure>
+      <figure><img src="img/tracebed-arquitetura.jpg" alt="Tela de arquitetura de automação do TraceBed" loading="lazy"><figcaption>Arquitetura de automação (Page Object, Fixtures, Data Builder)</figcaption></figure>
+      <figure><img src="img/tracebed-usabilidade.jpg" alt="Tela de usabilidade do TraceBed, com heurísticas e SUS" loading="lazy"><figcaption>Usabilidade: heurísticas, tarefas e SUS</figcaption></figure>
+      <figure><img src="img/tracebed-cicd.jpg" alt="Pipeline de CI/CD do TraceBed no GitHub Actions" loading="lazy"><figcaption>CI/CD: 108 testes de servidor e 18 e2e, com deploy automático</figcaption></figure>
     </div>
   </div>
 </section>
