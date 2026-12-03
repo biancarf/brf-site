@@ -44,7 +44,7 @@
 <li><b>Documentos e projetos:</b> os documentos que você envia, o que o TraceBed gera a partir deles, os resultados de execução e as evidências. São cifrados (AES-256-GCM) antes de ir ao banco, com chave derivada de cada usuário, e só o dono do projeto os abre. O administrador do TraceBed não lê esse conteúdo.</li>
 <li><b>Integrações opcionais:</b> se você informar o token do Jira, ele é guardado cifrado e nunca volta para a tela.</li></ul>
 <h2>Uso de inteligência artificial</h2>
-<p>Para gerar a documentação, o texto dos documentos que você envia é transmitido à API da Anthropic (Claude) no momento da geração. Envie apenas documentos que a sua empresa autorizou. A demonstração interativa usa um projeto fictício e não envia nada para a IA.</p>
+<p>Para gerar a documentação, o texto dos documentos que você envia é transmitido à API da Anthropic (Claude) no momento da geração. Antes do envio, o TraceBed troca por marcadores o que reconhece como CPF, CNPJ, cartão, e-mail e telefone (a opção pode ser desligada; nomes e endereços não são detectados). Envie apenas documentos que a sua empresa autorizou. A demonstração interativa usa um projeto fictício e não envia nada para a IA.</p>
 <h2>Base legal</h2>
 <p>Execução do serviço que você pediu (criar e usar a conta, receber uma demonstração) e, para segurança e prevenção de abuso, o legítimo interesse. Quando for preciso, pediremos o seu consentimento.</p>
 <h2>Por quanto tempo guardamos</h2>
