@@ -3,8 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TraceBed — BRF</title>
-<meta name="description" content="TraceBed: gera plano de teste, matriz de rastreabilidade, cenários, casos em Gherkin e dados de teste a partir dos documentos do projeto. Beta fechado e gratuito.">
+<title>TraceBed: plano de teste e rastreabilidade de requisitos</title>
+<meta name="description" content="TraceBed gera plano de teste, matriz de rastreabilidade, cenários, casos em Gherkin e dados de teste a partir dos documentos do projeto. Beta fechado.">
+<link rel="canonical" href="https://brf-qualityassurance.com.br/tracebed.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="BRF Quality Assurance">
+<meta property="og:title" content="TraceBed: plano de teste e rastreabilidade de requisitos">
+<meta property="og:description" content="TraceBed gera plano de teste, matriz de rastreabilidade, cenários, casos em Gherkin e dados de teste a partir dos documentos do projeto. Beta fechado.">
+<meta property="og:url" content="https://brf-qualityassurance.com.br/tracebed.html">
+<meta property="og:image" content="https://brf-qualityassurance.com.br/img/og-tracebed.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="css/extra.css">
 <link rel="icon" type="image/png" href="img/brf.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -179,6 +191,7 @@ nav a[aria-current=page]{color:var(--blue)}
       <a href="tracebed.html" aria-current=page>TraceBed</a>
       <a href="index.html#sobre">Sobre</a>
       <a href="index.html#contato">Contato</a>
+      <a class="btn-topo" href="tracebed.html#demonstracao">Agendar demonstração</a>
     </nav>
   </div>
 </header>
@@ -193,7 +206,8 @@ nav a[aria-current=page]{color:var(--blue)}
     <p style="margin-top:14px"><span class="selo breve">Beta fechado e gratuito</span></p>
     <p class="lead" style="margin-top:14px">Para analistas e líderes de QA que precisam transformar requisitos em plano de teste, matriz de rastreabilidade, casos e dados de teste, sem perder tempo com formatação e sem perder o controle das execuções.</p>
     <div class="acoes">
-      <a class="btn cheio" href="https://tracebed-bianca-qa.fly.dev/demo" target="_blank" rel="noopener">Ver a demonstração interativa</a>
+      <a class="btn cheio" href="#demonstracao">Agendar demonstração</a>
+      <a class="btn vazio" href="https://tracebed-bianca-qa.fly.dev/demo" target="_blank" rel="noopener">Testar a demonstração interativa</a>
       <a class="btn vazio" href="#video">Ver o vídeo</a>
     </div>
   </div>
@@ -207,8 +221,8 @@ nav a[aria-current=page]{color:var(--blue)}
         <p class="destaque">A IA não substitui o papel do QA. O analista valida os casos, executa os testes, anexa as evidências e informa a versão testada. A ferramenta padroniza, organiza e registra tudo.</p>
         <div class="acoes" style="margin-top:22px">
           <a class="btn cheio" href="https://tracebed-bianca-qa.fly.dev/demo" target="_blank" rel="noopener">Ver a demonstração interativa</a>
-          <a class="btn vazio" href="https://tracebed-bianca-qa.fly.dev/portfolio" target="_blank" rel="noopener">Ver o portfólio</a>
-          <a class="btn vazio" href="#beta">Pedir acesso ao beta</a>
+          <a class="btn vazio" href="https://tracebed-bianca-qa.fly.dev/portfolio" target="_blank" rel="noopener">Ver telas da ferramenta</a>
+          <a class="btn vazio" href="#demonstracao">Pedir demonstração</a>
         </div>
       </div>
       <div class="fluxo" aria-label="Fluxo do TraceBed">
@@ -250,16 +264,69 @@ nav a[aria-current=page]{color:var(--blue)}
     </div>
   </div>
 </section>
-<section class="band" id="beta">
-  <div class="wrap chamada">
-    <div>
-      <h2>Quer participar do beta?</h2>
-      <p class="lead" style="margin-top:12px">O beta é fechado e gratuito. Peça acesso pelo WhatsApp ou e-mail.</p>
+<section class="band cinza" id="antes-depois">
+  <div class="wrap">
+    <h2>Antes e depois</h2>
+    <p class="lead" style="margin-top:12px">As mesmas tarefas de QA, com e sem o TraceBed.</p>
+    <div class="tabela"><table>
+      <thead><tr><th>Tarefa</th><th>Como se faz hoje</th><th>Com o TraceBed</th></tr></thead>
+      <tbody>
+        <tr><td>Plano de teste</td><td>Documento escrito à mão, em um modelo diferente a cada projeto</td><td>Gerado a partir dos documentos do projeto, no mesmo padrão</td></tr>
+        <tr><td>Rastreabilidade</td><td>Planilha de requisitos atualizada manualmente</td><td>RTM ligando requisito, cenário e caso, com as lacunas de cobertura à vista</td></tr>
+        <tr><td>Cenários e casos</td><td>Escritos um a um, no formato de cada pessoa</td><td>Cenários com justificativa e casos em Gherkin para o analista revisar</td></tr>
+        <tr><td>Dados de teste</td><td>Montados à mão em planilha</td><td>Gerados junto com os casos</td></tr>
+        <tr><td>Execução e evidências</td><td>Resultado numa planilha, evidências em pastas soltas</td><td>Resultado por caso, com versão testada, histórico e evidências no mesmo lugar</td></tr>
+        <tr><td>Entrega para Jira, Xray ou Playwright</td><td>Cópia e formatação manual</td><td>Exporta CSV para Jira/Xray, Excel, relatório HTML e pacote Playwright</td></tr>
+        <tr><td>Decisão de liberar a versão</td><td>Conferência manual dos números</td><td>Auditoria por regra e parecer calculado pelos critérios que você define</td></tr>
+      </tbody></table></div>
+  </div>
+</section>
+<section class="band" id="funcionalidades">
+  <div class="wrap">
+    <h2>Funcionalidades em imagens</h2>
+    <div class="feats">
+      <div class="feat"><div><h3>Matriz de rastreabilidade</h3><p>Cada requisito ligado a cenários e casos, sempre no mesmo formato.</p></div><img src="img/tracebed-rtm.jpg" alt="Matriz de rastreabilidade do TraceBed" width="760" height="380"></div>
+      <div class="feat"><div><h3>Cenários com justificativa</h3><p>Cada cenário diz por que existe, o que facilita a revisão.</p></div><img src="img/tracebed-cenarios-corte.jpg" alt="Tabela de cenários com a coluna Por que este cenário" width="760" height="380"></div>
+      <div class="feat"><div><h3>Casos em Gherkin e dados de teste</h3><p>Casos em BDD prontos para revisar, com dados de teste.</p></div><img src="img/tracebed-casos.jpg" alt="Casos de teste do TraceBed" width="760" height="380"></div>
+      <div class="feat"><div><h3>Lacunas de cobertura</h3><p>Aponta, por regra, o que pode ter ficado sem teste.</p></div><img src="img/tracebed-lacunas.jpg" alt="Análise de lacunas de cobertura" width="760" height="380"></div>
+      <div class="feat"><div><h3>Execução com versão e build</h3><p>Registra o resultado por caso com a versão testada, a build e a data.</p></div><img src="img/tracebed-build.jpg" alt="Registro de execução com versão e build" width="760" height="380"></div>
+      <div class="feat"><div><h3>Auditoria e parecer de liberação</h3><p>Confere o projeto por regra e calcula o parecer com os seus critérios.</p></div><img src="img/tracebed-auditoria.jpg" alt="Auditoria e liberação do TraceBed" width="760" height="380"></div>
     </div>
-    <div class="acoes">
-      <a class="btn cheio" href="https://wa.me/5548991826400?text=Ol%C3%A1%2C%20Bianca!%20Quero%20participar%20do%20beta%20do%20TraceBed.">Pedir pelo WhatsApp</a>
-      <a class="btn vazio" href="mailto:biancarfranca@gmail.com?subject=Acesso%20ao%20beta%20do%20TraceBed">Pedir por e-mail</a>
+  </div>
+</section>
+<section class="band" id="documentos">
+  <div class="wrap">
+    <h2>Seus documentos</h2>
+    <p class="lead" style="margin-top:12px">Requisitos de uma empresa são sensíveis. Estas são as respostas diretas sobre como o TraceBed trata os seus.</p>
+    <div class="q4">
+      <div><h3>Quem pode ver os meus documentos?</h3><p>Só você. Cada usuário só abre os próprios projetos, e o administrador do TraceBed não lê o conteúdo deles.</p></div>
+      <div><h3>Como eles ficam guardados?</h3><p>O texto, os resultados, o nome do projeto e as evidências são cifrados (AES-256-GCM) antes de ir para o banco, com uma chave derivada de cada usuário.</p></div>
+      <div><h3>Eles vão para uma IA?</h3><p>Sim. Na hora de gerar, o texto dos documentos é enviado à API da Anthropic (Claude). Por isso, só envie documentos que a sua empresa autorizou, ou teste antes com o projeto fictício da demonstração.</p></div>
+      <div><h3>Posso apagar?</h3><p>Sim. Excluir um projeto apaga também as evidências dele. Para apagar a conta e todos os seus dados, peça por e-mail.</p></div>
     </div>
+    <p>Detalhes na <a href="privacidade.html">Política de privacidade</a> e nos <a href="termos.html">Termos de uso</a>.</p>
+  </div>
+</section>
+<section class="band cinza" id="lista-completa">
+  <div class="wrap">
+    <h2>Lista completa de funcionalidades</h2>
+    <ul class="checks"><h3>Gera a partir dos documentos</h3><li>Plano de teste</li><li>Matriz de rastreabilidade (RTM)</li><li>Cenários com justificativa</li><li>Casos em Gherkin com nível de detalhe ajustável</li><li>Dados de teste</li><li>Análise de lacunas de cobertura</li><h3>Execução e evidências</h3><li>Resultado por caso (aprovado, reprovado, bloqueado)</li><li>Versão e build testadas em cada execução</li><li>Histórico sem sobrescrever</li><li>Evidências em imagem e vídeo, cifradas, com SHA-256</li><li>Opção de exigir evidência para aprovar ou reprovar</li><h3>Gestão da qualidade</h3><li>Indicadores com meta e OKR</li><li>Riscos e ações corretivas e preventivas</li><li>Auditoria por regra e parecer de liberação</li><li>Usabilidade: heurísticas, sessões e SUS</li><li>Arquitetura de automação modular</li><li>Relatórios de código e segurança com portão de qualidade</li><h3>Integrações e exportação</h3><li>CSV para Jira/Xray e tarefa do Jira por requisito</li><li>Leitura de Jira e Confluence</li><li>OpenAPI/Postman e esquema de banco (consultas SELECT)</li><li>Excel e relatório HTML</li><li>Pacote Playwright em TypeScript e importação de resultados JUnit</li><li>Avisos por webhook (n8n)</li><h3>Segurança e operação</h3><li>Cadastro aprovado por administrador</li><li>Documentos cifrados por usuário</li><li>Cota mensal de gerações</li><li>Registro de atividade</li></ul>
+  </div>
+</section>
+<section class="band" id="demonstracao">
+  <div class="wrap">
+    <h2>Pedir demonstração</h2>
+    <p class="lead" style="margin-top:12px">Conte um pouco sobre o seu time. A demonstração é gratuita e o TraceBed está em beta fechado.</p>
+    <form class="form-demo" id="f-demo">
+      <div class="duas-col"><label>Nome<input name="nome" required autocomplete="name"></label><label>Empresa<input name="empresa" required autocomplete="organization"></label></div>
+      <div class="duas-col"><label>Cargo<input name="cargo" autocomplete="organization-title"></label>
+      <label>Tamanho do time de QA<select name="time"><option>Só eu</option><option>2 a 5 pessoas</option><option>6 a 15 pessoas</option><option>Mais de 15 pessoas</option></select></label></div>
+      <label>Ferramentas que usa hoje <span class="peq">Jira, Xray, planilhas…</span><input name="ferr"></label>
+      <div class="acoes"><button class="btn cheio" type="submit">Enviar pedido por e-mail</button>
+      <a class="btn vazio" id="agenda" href="#" hidden target="_blank" rel="noopener">Escolher horário na agenda</a>
+      <a class="btn vazio" href="https://wa.me/5548991826400?text=Ol%C3%A1%2C%20Bianca!%20Quero%20uma%20demonstra%C3%A7%C3%A3o%20do%20TraceBed.">Falar pelo WhatsApp</a></div>
+      <p class="peq" style="color:var(--soft);font-size:14px">O botão abre o seu programa de e-mail com o pedido preenchido. Usamos esses dados só para responder à demonstração (veja a <a href="privacidade.html">Política de privacidade</a>).</p>
+    </form>
   </div>
 </section>
 </main>
@@ -267,8 +334,19 @@ nav a[aria-current=page]{color:var(--blue)}
   <div class="wrap">
     <span>© 2026 Bianca Rocha França (BRF). Todos os direitos reservados.</span>
     <span><a href="mailto:biancarfranca@gmail.com">biancarfranca@gmail.com</a> • WhatsApp (48) 99182-6400</span>
+    <span class="links"><a href="privacidade.html">Política de privacidade</a><a href="termos.html">Termos de uso</a></span>
   </div>
 </footer>
 
+<script>
+(function(){
+  var AGENDA_URL=""; /* cole aqui o link da página de agendamento (Google Agenda ou Calendly) */
+  var ag=document.getElementById("agenda"); if(ag&&AGENDA_URL){ag.href=AGENDA_URL;ag.hidden=false}
+  var f=document.getElementById("f-demo"); if(!f)return;
+  f.addEventListener("submit",function(e){e.preventDefault();var d=new FormData(f);
+    var t="Olá, Bianca! Quero uma demonstração do TraceBed.\n\nNome: "+d.get("nome")+"\nEmpresa: "+d.get("empresa")+"\nCargo: "+d.get("cargo")+"\nTime de QA: "+d.get("time")+"\nFerramentas: "+d.get("ferr");
+    location.href="mailto:biancarfranca@gmail.com?subject="+encodeURIComponent("Demonstração do TraceBed")+"&body="+encodeURIComponent(t)});
+})();
+</script>
 </body>
 </html>

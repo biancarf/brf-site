@@ -1,0 +1,49 @@
+/* componentes novos: botão do topo, faixa "o que gera", antes e depois, funcionalidades, documentos, formulário, páginas de texto */
+nav{align-items:center}
+nav a.btn-topo{background:var(--blue);color:#fff;padding:8px 16px;border-radius:9px;font-weight:700;font-size:14.5px}
+nav a.btn-topo:hover{color:#fff;filter:brightness(1.1)}
+.hero-tb h1{max-width:18em}
+.hero-tb .acoes{margin-top:26px}
+.selo-beta{display:inline-block;margin-bottom:16px;font-size:13px;font-weight:700;padding:3px 10px;border-radius:99px;background:color-mix(in srgb,var(--violet) 14%,transparent);color:var(--violet)}
+.gera{margin-top:clamp(32px,4vw,52px)}
+.gera h2{font-size:clamp(22px,2.6vw,28px)}
+.gera ul{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.gera li{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:18px 12px;display:grid;justify-items:center;gap:10px;text-align:center;font-weight:700;font-size:15px}
+.gera li svg{width:38px;height:38px;stroke:var(--violet);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.gera .exporta{margin-top:16px;color:var(--soft);font-size:15.5px}
+.tabela{overflow-x:auto;margin-top:28px;border:1px solid var(--line);border-radius:14px}
+.tabela table{border-collapse:collapse;width:100%;min-width:640px;font-size:15.5px}
+.tabela th,.tabela td{text-align:left;padding:13px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+.tabela th{background:var(--panel);font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+.tabela tr:last-child td{border-bottom:0}
+.tabela td:first-child{font-weight:700}
+.tabela td:nth-child(2){color:var(--soft)}
+.feats{display:grid;gap:36px;margin-top:36px}
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:center}
+
+.feat img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);box-shadow:0 18px 36px -26px rgba(10,20,50,.5)}
+.feat p{color:var(--soft);margin-top:8px}
+.q4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:30px}
+.q4 div{border:1px solid var(--line);border-radius:14px;padding:20px;background:var(--bg)}
+.q4 h3{font-size:18px}
+.q4 p{color:var(--soft);margin-top:8px;font-size:15.5px}
+.q4+p{margin-top:18px;color:var(--soft);font-size:15px}
+.checks{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 36px}
+.checks li{display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px;align-items:start;font-size:15.5px}
+.checks li::before{content:"✓";display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:color-mix(in srgb,var(--ok) 16%,transparent);color:var(--ok);font-weight:800;font-size:13px}
+.checks h3{grid-column:1/-1;font-size:17px;margin-top:14px}
+.form-demo{display:grid;gap:14px;margin-top:24px;max-width:640px}
+.form-demo label{display:grid;gap:6px;font-weight:600;font-size:15px}
+.form-demo input,.form-demo select,.form-demo textarea{font:inherit;padding:10px 12px;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink)}
+.form-demo input:focus,.form-demo select:focus,.form-demo textarea:focus{outline:3px solid var(--violet);outline-offset:1px}
+.form-demo .duas-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.form-demo .peq{color:var(--soft);font-size:14px;font-weight:400}
+.texto{max-width:760px;margin:0 auto}
+.texto h1{font-size:clamp(30px,4vw,42px)}
+.texto h2{font-size:22px;margin-top:34px}
+.texto p,.texto li{color:var(--soft);margin-top:10px}
+.texto ul{padding-left:22px;margin:8px 0 0}
+.texto .data{font-size:14px;margin-top:10px}
+footer .links{display:flex;gap:16px;flex-wrap:wrap}
+@media(max-width:900px){.gera ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.feat,.q4,.checks,.form-demo .duas-col{grid-template-columns:minmax(0,1fr)}.gera ul{grid-template-columns:repeat(2,minmax(0,1fr))}}

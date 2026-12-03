@@ -3,8 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BRF Quality Assurance</title>
-<meta name="description" content="Ferramentas desenvolvidas por Bianca Rocha França (BRF): SortDeck, para organizar arquivos de todos os discos, e TraceBed, para documentação de testes.">
+<title>BRF Quality Assurance: TraceBed e SortDeck</title>
+<meta name="description" content="TraceBed gera plano de teste, matriz de rastreabilidade, cenários e casos em Gherkin a partir dos requisitos. SortDeck organiza arquivos de todos os discos.">
+<link rel="canonical" href="https://brf-qualityassurance.com.br/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="BRF Quality Assurance">
+<meta property="og:title" content="BRF Quality Assurance: TraceBed e SortDeck">
+<meta property="og:description" content="TraceBed gera plano de teste, matriz de rastreabilidade, cenários e casos em Gherkin a partir dos requisitos. SortDeck organiza arquivos de todos os discos.">
+<meta property="og:url" content="https://brf-qualityassurance.com.br/">
+<meta property="og:image" content="https://brf-qualityassurance.com.br/img/og-home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="css/extra.css">
 <link rel="icon" type="image/png" href="img/brf.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -179,28 +191,56 @@ nav a[aria-current=page]{color:var(--blue)}
       <a href="tracebed.html">TraceBed</a>
       <a href="index.html#sobre">Sobre</a>
       <a href="index.html#contato">Contato</a>
+      <a class="btn-topo" href="tracebed.html#demonstracao">Agendar demonstração</a>
     </nav>
   </div>
 </header>
 <main id="inicio">
-<section class="band abre" style="padding-bottom:clamp(44px,6vw,88px)">
+<section class="band abre hero-tb" style="padding-bottom:clamp(44px,6vw,80px)">
   <div class="wrap">
-    <h1 style="max-width:16em">Ferramentas de quem vive qualidade de software</h1>
-    <p class="lead" style="margin-top:16px">Aplicativos desenvolvidos por uma QA Lead para resolver problemas reais: organizar os arquivos de todos os seus discos e documentar testes de forma padronizada.</p>
-    <p class="quem">Desenvolvido por <b>Bianca Rocha França</b> • Florianópolis/SC</p>
-
-    <h2 style="margin-top:clamp(44px,6vw,72px)">Duas ferramentas, um mesmo cuidado</h2>
-    <p class="lead" style="margin-top:12px">Cada ferramenta nasce de uma rotina que tomava tempo demais. Simples de usar, com tudo registrado e nada feito sem você ver antes.</p>
+    <span class="selo-beta">TraceBed • beta fechado e gratuito</span>
+    <h1>Dos requisitos ao plano de teste, à matriz de rastreabilidade e aos casos em Gherkin, num só lugar</h1>
+    <p class="lead" style="margin-top:16px">O TraceBed lê os documentos do projeto e gera a documentação de testes no mesmo padrão. O analista revisa, executa e registra tudo com versão e evidências.</p>
+    <div class="acoes">
+      <a class="btn cheio" href="tracebed.html#demonstracao">Agendar demonstração</a>
+      <a class="btn vazio" href="https://tracebed-bianca-qa.fly.dev/demo" target="_blank" rel="noopener">Testar a demonstração interativa</a>
+    </div>
+    <p class="quem">Desenvolvido por <b>Bianca Rocha França</b>, QA Lead • Florianópolis/SC</p>
+    <div class="gera">
+      <h2>O que o TraceBed gera</h2>
+      <ul>
+        <li><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="9" y="6" width="22" height="29" rx="3"/><path d="M15 6h10v4H15zM14 17h12M14 23h12M14 29h7"/></svg>Plano de teste</li>
+        <li><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="8" width="28" height="24" rx="3"/><path d="M6 16h28M6 24h28M16 8v24M25 8v24"/></svg>Matriz de rastreabilidade</li>
+        <li><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="9" cy="20" r="3.5"/><circle cx="31" cy="10" r="3.5"/><circle cx="31" cy="30" r="3.5"/><path d="M12.5 20H20c3 0 3-10 7.5-10M20 20c3 0 3 10 7.5 10"/></svg>Cenários</li>
+        <li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M15 12 7 20l8 8M25 12l8 8-8 8M22 9l-4 22"/></svg>Casos em Gherkin</li>
+        <li><svg viewBox="0 0 40 40" aria-hidden="true"><ellipse cx="20" cy="10" rx="11" ry="4.5"/><path d="M9 10v20c0 2.5 5 4.5 11 4.5s11-2 11-4.5V10M9 20c0 2.5 5 4.5 11 4.5s11-2 11-4.5"/></svg>Dados de teste</li>
+      </ul>
+      <p class="exporta">Exporta para Jira/Xray, Excel, relatório HTML e Playwright.</p>
+    </div>
+  </div>
+</section>
+<section class="band cinza" id="antes-depois">
+  <div class="wrap">
+    <h2>Antes e depois</h2>
+    <p class="lead" style="margin-top:12px">As mesmas tarefas de QA, com e sem o TraceBed.</p>
+    <div class="tabela"><table>
+      <thead><tr><th>Tarefa</th><th>Como se faz hoje</th><th>Com o TraceBed</th></tr></thead>
+      <tbody>
+        <tr><td>Plano de teste</td><td>Documento escrito à mão, em um modelo diferente a cada projeto</td><td>Gerado a partir dos documentos do projeto, no mesmo padrão</td></tr>
+        <tr><td>Rastreabilidade</td><td>Planilha de requisitos atualizada manualmente</td><td>RTM ligando requisito, cenário e caso, com as lacunas de cobertura à vista</td></tr>
+        <tr><td>Cenários e casos</td><td>Escritos um a um, no formato de cada pessoa</td><td>Cenários com justificativa e casos em Gherkin para o analista revisar</td></tr>
+        <tr><td>Dados de teste</td><td>Montados à mão em planilha</td><td>Gerados junto com os casos</td></tr>
+        <tr><td>Execução e evidências</td><td>Resultado numa planilha, evidências em pastas soltas</td><td>Resultado por caso, com versão testada, histórico e evidências no mesmo lugar</td></tr>
+        <tr><td>Entrega para Jira, Xray ou Playwright</td><td>Cópia e formatação manual</td><td>Exporta CSV para Jira/Xray, Excel, relatório HTML e pacote Playwright</td></tr>
+        <tr><td>Decisão de liberar a versão</td><td>Conferência manual dos números</td><td>Auditoria por regra e parecer calculado pelos critérios que você define</td></tr>
+      </tbody></table></div>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <h2>As ferramentas</h2>
+    <p class="lead" style="margin-top:12px">Cada ferramenta nasce de uma rotina que tomava tempo demais. Tudo registrado, e nada feito sem você ver antes.</p>
     <div class="home-cards">
-      <a class="hcard" href="sortdeck.html">
-        <div class="vitrine"><img src="videos/sortdeck-capa.jpg" alt="Tela do SortDeck"></div>
-        <div class="corpo">
-          <div class="cab"><img src="img/sortdeck.png" alt=""><div><h3>SortDeck</h3><span class="selo">Disponível • 7 dias grátis</span></div></div>
-          <p>Localiza e organiza os arquivos de todos os seus discos, busca até dentro dos documentos e funciona sem internet.</p>
-          <p style="font-size:14.5px">Windows • macOS • Linux</p>
-          <span class="btn cheio">Abrir a página do SortDeck</span>
-        </div>
-      </a>
       <a class="hcard" href="tracebed.html">
         <div class="vitrine"><img src="videos/tracebed-capa.jpg" alt="Tela do TraceBed"></div>
         <div class="corpo">
@@ -210,7 +250,29 @@ nav a[aria-current=page]{color:var(--blue)}
           <span class="btn vazio">Conhecer o TraceBed</span>
         </div>
       </a>
+      <a class="hcard" href="sortdeck.html">
+        <div class="vitrine"><img src="videos/sortdeck-capa.jpg" alt="Tela do SortDeck"></div>
+        <div class="corpo">
+          <div class="cab"><img src="img/sortdeck.png" alt=""><div><h3>SortDeck</h3><span class="selo">Disponível • 7 dias grátis</span></div></div>
+          <p>Localiza e organiza os arquivos de todos os seus discos, busca até dentro dos documentos e funciona sem internet.</p>
+          <p style="font-size:14.5px">Windows • macOS • Linux</p>
+          <span class="btn cheio">Abrir a página do SortDeck</span>
+        </div>
+      </a>
     </div>
+  </div>
+</section>
+<section class="band" id="documentos">
+  <div class="wrap">
+    <h2>Seus documentos</h2>
+    <p class="lead" style="margin-top:12px">Requisitos de uma empresa são sensíveis. Estas são as respostas diretas sobre como o TraceBed trata os seus.</p>
+    <div class="q4">
+      <div><h3>Quem pode ver os meus documentos?</h3><p>Só você. Cada usuário só abre os próprios projetos, e o administrador do TraceBed não lê o conteúdo deles.</p></div>
+      <div><h3>Como eles ficam guardados?</h3><p>O texto, os resultados, o nome do projeto e as evidências são cifrados (AES-256-GCM) antes de ir para o banco, com uma chave derivada de cada usuário.</p></div>
+      <div><h3>Eles vão para uma IA?</h3><p>Sim. Na hora de gerar, o texto dos documentos é enviado à API da Anthropic (Claude). Por isso, só envie documentos que a sua empresa autorizou, ou teste antes com o projeto fictício da demonstração.</p></div>
+      <div><h3>Posso apagar?</h3><p>Sim. Excluir um projeto apaga também as evidências dele. Para apagar a conta e todos os seus dados, peça por e-mail.</p></div>
+    </div>
+    <p>Detalhes na <a href="privacidade.html">Política de privacidade</a> e nos <a href="termos.html">Termos de uso</a>.</p>
   </div>
 </section>
 <section class="band cinza" id="sobre">
@@ -233,6 +295,7 @@ nav a[aria-current=page]{color:var(--blue)}
   <div class="wrap">
     <span>© 2026 Bianca Rocha França (BRF). Todos os direitos reservados.</span>
     <span><a href="mailto:biancarfranca@gmail.com">biancarfranca@gmail.com</a> • WhatsApp (48) 99182-6400</span>
+    <span class="links"><a href="privacidade.html">Política de privacidade</a><a href="termos.html">Termos de uso</a></span>
   </div>
 </footer>
 
