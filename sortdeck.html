@@ -179,9 +179,11 @@ nav a[aria-current=page]{color:var(--blue)}
 .sistemas span{color:var(--soft);font-size:15.5px}
 @media(max-width:760px){.home-cards,.chamada,.sistemas,.prints{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){.hcard{transition:none}}
+.skip{position:fixed;left:12px;top:-60px;z-index:1000;padding:10px 16px;background:#111;color:#fff;font-weight:600;text-decoration:none}.skip:focus{top:0}
 </style>
 </head>
 <body>
+<a class="skip" href="#conteudo-principal">Pular para o conteúdo</a>
 <header>
   <div class="topo">
     <a class="marca" href="index.html"><img src="img/brf.png" alt="Logo BRF">BRF Quality Assurance</a>
@@ -195,7 +197,7 @@ nav a[aria-current=page]{color:var(--blue)}
     </nav>
   </div>
 </header>
-<main id="inicio">
+<main id="conteudo-principal" tabindex="-1">
 <section class="band prod-abre">
   <div class="wrap">
     <p class="migalha"><a href="index.html">Início</a> › SortDeck</p>
