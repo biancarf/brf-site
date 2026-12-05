@@ -1,28 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 722" width="1240" height="722" role="img" aria-labelledby="t d" font-family="Georgia,'DejaVu Serif',serif">
-<title id="t">Diagrama de casos de uso: perfil Administrador</title><desc id="d">Cuida das pessoas e da cota. É a única conta com gerações sem limite. Pode: Aprovar ou rejeitar cadastros; Definir o perfil: tester, analista ou gerente; Ajustar a cota de gerações por pessoa; Bloquear, desbloquear e excluir usuários; Tornar outra pessoa administradora; Ver a auditoria; Usar a ferramenta de teste (gerações sem limite). Não pode: Ver projetos de outras pessoas sem convite; Tirar o último administrador ativo.</desc>
-<rect width="1240" height="722" fill="#f2ebdb"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 854" width="1240" height="854" role="img" aria-labelledby="t d" font-family="Georgia,'DejaVu Serif',serif">
+<title id="t">Diagrama de casos de uso: perfil Administrador</title><desc id="d">Cuida das pessoas e da cota. É a única conta com gerações sem limite. Pode: Aprovar ou rejeitar cadastros; Definir o perfil: tester, analista ou gerente; Ajustar a cota de gerações por pessoa; Bloquear, desbloquear e excluir usuários; Tornar outra pessoa administradora; Ver a auditoria; Configurar a conta da IA e ver o consumo de tokens; Fazer e baixar o backup do banco; Usar a ferramenta de teste (gerações sem limite). Não pode: Ver projetos de outras pessoas sem convite; Tirar o último administrador ativo.</desc>
+<rect width="1240" height="854" fill="#f2ebdb"/>
 <text x="30" y="44" font-size="26" font-weight="700" fill="#27231a">Perfil: Administrador</text>
 <text x="30" y="72" font-size="14" fill="#625a46">Cuida das pessoas e da cota. É a única conta com gerações sem limite.</text>
-<rect x="250" y="96" width="960" height="566" fill="#fbf8f0" stroke="#27231a" stroke-width="1.5"/>
+<rect x="250" y="96" width="960" height="698" fill="#fbf8f0" stroke="#27231a" stroke-width="1.5"/>
 <text x="264" y="118" font-size="12" fill="#625a46" letter-spacing="1.5" font-family="monospace">SISTEMA · TRACEBED</text>
 <text x="490" y="136" text-anchor="middle" font-size="13" font-weight="700" fill="#4a5a22" font-family="monospace" letter-spacing="1.5">PODE</text>
 <text x="970" y="136" text-anchor="middle" font-size="13" font-weight="700" fill="#9b2c1c" font-family="monospace" letter-spacing="1.5">NÃO PODE</text>
-<line x1="146" y1="363" x2="275" y2="178" stroke="#4a5a22" stroke-width="1.4"/>
-<line x1="146" y1="363" x2="275" y2="244" stroke="#4a5a22" stroke-width="1.4"/>
-<line x1="146" y1="363" x2="275" y2="310" stroke="#4a5a22" stroke-width="1.4"/>
-<line x1="146" y1="363" x2="275" y2="376" stroke="#4a5a22" stroke-width="1.4"/>
-<line x1="146" y1="363" x2="275" y2="442" stroke="#4a5a22" stroke-width="1.4"/>
-<line x1="146" y1="363" x2="275" y2="508" stroke="#4a5a22" stroke-width="1.4"/>
-<line x1="146" y1="363" x2="275" y2="574" stroke="#4a5a22" stroke-width="1.4"/>
+<line x1="146" y1="429" x2="275" y2="178" stroke="#4a5a22" stroke-width="1.4"/>
+<line x1="146" y1="429" x2="275" y2="244" stroke="#4a5a22" stroke-width="1.4"/>
+<line x1="146" y1="429" x2="275" y2="310" stroke="#4a5a22" stroke-width="1.4"/>
+<line x1="146" y1="429" x2="275" y2="376" stroke="#4a5a22" stroke-width="1.4"/>
+<line x1="146" y1="429" x2="275" y2="442" stroke="#4a5a22" stroke-width="1.4"/>
+<line x1="146" y1="429" x2="275" y2="508" stroke="#4a5a22" stroke-width="1.4"/>
+<line x1="146" y1="429" x2="275" y2="574" stroke="#4a5a22" stroke-width="1.4"/>
+<line x1="146" y1="429" x2="275" y2="640" stroke="#4a5a22" stroke-width="1.4"/>
+<line x1="146" y1="429" x2="275" y2="706" stroke="#4a5a22" stroke-width="1.4"/>
 <ellipse cx="490" cy="178" rx="210" ry="26" fill="#e3e6c9" stroke="#4a5a22" stroke-width="1.6"/><text x="490" y="183" text-anchor="middle" font-size="13" fill="#27231a">Aprovar ou rejeitar cadastros</text>
 <ellipse cx="490" cy="244" rx="210" ry="26" fill="#e3e6c9" stroke="#4a5a22" stroke-width="1.6"/><text x="490" y="241" text-anchor="middle" font-size="13" fill="#27231a">Definir o perfil: tester, analista ou</text><text x="490" y="257" text-anchor="middle" font-size="13" fill="#27231a">gerente</text>
 <ellipse cx="490" cy="310" rx="210" ry="26" fill="#e3e6c9" stroke="#4a5a22" stroke-width="1.6"/><text x="490" y="315" text-anchor="middle" font-size="13" fill="#27231a">Ajustar a cota de gerações por pessoa</text>
 <ellipse cx="490" cy="376" rx="210" ry="26" fill="#e3e6c9" stroke="#4a5a22" stroke-width="1.6"/><text x="490" y="381" text-anchor="middle" font-size="13" fill="#27231a">Bloquear, desbloquear e excluir usuários</text>
 <ellipse cx="490" cy="442" rx="210" ry="26" fill="#e3e6c9" stroke="#4a5a22" stroke-width="1.6"/><text x="490" y="447" text-anchor="middle" font-size="13" fill="#27231a">Tornar outra pessoa administradora</text>
 <ellipse cx="490" cy="508" rx="210" ry="26" fill="#e3e6c9" stroke="#4a5a22" stroke-width="1.6"/><text x="490" y="513" text-anchor="middle" font-size="13" fill="#27231a">Ver a auditoria</text>
-<ellipse cx="490" cy="574" rx="210" ry="26" fill="#e3e6c9" stroke="#4a5a22" stroke-width="1.6"/><text x="490" y="571" text-anchor="middle" font-size="13" fill="#27231a">Usar a ferramenta de teste (gerações sem</text><text x="490" y="587" text-anchor="middle" font-size="13" fill="#27231a">limite)</text>
+<ellipse cx="490" cy="574" rx="210" ry="26" fill="#e3e6c9" stroke="#4a5a22" stroke-width="1.6"/><text x="490" y="571" text-anchor="middle" font-size="13" fill="#27231a">Configurar a conta da IA e ver o consumo</text><text x="490" y="587" text-anchor="middle" font-size="13" fill="#27231a">de tokens</text>
+<ellipse cx="490" cy="640" rx="210" ry="26" fill="#e3e6c9" stroke="#4a5a22" stroke-width="1.6"/><text x="490" y="645" text-anchor="middle" font-size="13" fill="#27231a">Fazer e baixar o backup do banco</text>
+<ellipse cx="490" cy="706" rx="210" ry="26" fill="#e3e6c9" stroke="#4a5a22" stroke-width="1.6"/><text x="490" y="703" text-anchor="middle" font-size="13" fill="#27231a">Usar a ferramenta de teste (gerações sem</text><text x="490" y="719" text-anchor="middle" font-size="13" fill="#27231a">limite)</text>
 <ellipse cx="970" cy="178" rx="210" ry="26" fill="#efe9d8" stroke="#a89d82" stroke-width="1.6" stroke-dasharray="6 4"/><text x="970" y="175" text-anchor="middle" font-size="13" fill="#8a8068">✗ Ver projetos de outras pessoas sem</text><text x="970" y="191" text-anchor="middle" font-size="13" fill="#8a8068">convite</text>
 <ellipse cx="970" cy="244" rx="210" ry="26" fill="#efe9d8" stroke="#a89d82" stroke-width="1.6" stroke-dasharray="6 4"/><text x="970" y="249" text-anchor="middle" font-size="13" fill="#8a8068">✗ Tirar o último administrador ativo</text>
-<g stroke="#27231a" stroke-width="2.4" fill="none"><circle cx="120" cy="337" r="13" fill="#fbf8f0"/><line x1="120" y1="350" x2="120" y2="389"/><line x1="96" y1="363" x2="144" y2="363"/><line x1="120" y1="389" x2="100" y2="421"/><line x1="120" y1="389" x2="140" y2="421"/></g><text x="120" y="443" text-anchor="middle" font-size="15" font-weight="700" fill="#27231a">Administrador</text>
-<text x="30" y="698" font-size="13" fill="#625a46">Não vê o conteúdo dos projetos de terceiros. O sistema impede bloquear ou excluir o último administrador ativo.</text>
+<g stroke="#27231a" stroke-width="2.4" fill="none"><circle cx="120" cy="403" r="13" fill="#fbf8f0"/><line x1="120" y1="416" x2="120" y2="455"/><line x1="96" y1="429" x2="144" y2="429"/><line x1="120" y1="455" x2="100" y2="487"/><line x1="120" y1="455" x2="140" y2="487"/></g><text x="120" y="509" text-anchor="middle" font-size="15" font-weight="700" fill="#27231a">Administrador</text>
+<text x="30" y="830" font-size="13" fill="#625a46">Não vê o conteúdo dos projetos de terceiros. O sistema impede bloquear ou excluir o último administrador ativo.</text>
 </svg>
