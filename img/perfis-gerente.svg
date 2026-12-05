@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 590" width="1240" height="590" role="img" aria-labelledby="t d" font-family="Georgia,'DejaVu Serif',serif">
+<title id="t">Diagrama de casos de uso: perfil Gerente de teste</title><desc id="d">Tudo do analista, mais a visão e o controle de todos os projetos. Pode: Tudo o que o analista faz; Ver todos os projetos de todas as pessoas; Convidar e remover pessoas de qualquer projeto; Apagar qualquer projeto; Apagar evidências de qualquer pessoa do projeto. Não pode: Aprovar cadastros e definir perfis; Ajustar a cota de IA das pessoas; Ver a auditoria; Gerações sem limite.</desc>
+<rect width="1240" height="590" fill="#f2ebdb"/>
+<text x="30" y="44" font-size="26" font-weight="700" fill="#27231a">Perfil: Gerente de teste</text>
+<text x="30" y="72" font-size="14" fill="#625a46">Tudo do analista, mais a visão e o controle de todos os projetos.</text>
+<rect x="250" y="96" width="960" height="434" fill="#fbf8f0" stroke="#27231a" stroke-width="1.5"/>
+<text x="264" y="118" font-size="12" fill="#625a46" letter-spacing="1.5" font-family="monospace">SISTEMA · TRACEBED</text>
+<text x="490" y="136" text-anchor="middle" font-size="13" font-weight="700" fill="#4a5a22" font-family="monospace" letter-spacing="1.5">PODE</text>
+<text x="970" y="136" text-anchor="middle" font-size="13" font-weight="700" fill="#9b2c1c" font-family="monospace" letter-spacing="1.5">NÃO PODE</text>
+<line x1="146" y1="297" x2="275" y2="178" stroke="#4a5a22" stroke-width="1.4"/>
+<line x1="146" y1="297" x2="275" y2="244" stroke="#4a5a22" stroke-width="1.4"/>
+<line x1="146" y1="297" x2="275" y2="310" stroke="#4a5a22" stroke-width="1.4"/>
+<line x1="146" y1="297" x2="275" y2="376" stroke="#4a5a22" stroke-width="1.4"/>
+<line x1="146" y1="297" x2="275" y2="442" stroke="#4a5a22" stroke-width="1.4"/>
+<ellipse cx="490" cy="178" rx="210" ry="26" fill="#e3e6c9" stroke="#4a5a22" stroke-width="1.6"/><text x="490" y="183" text-anchor="middle" font-size="13" fill="#27231a">Tudo o que o analista faz</text>
+<ellipse cx="490" cy="244" rx="210" ry="26" fill="#e3e6c9" stroke="#4a5a22" stroke-width="1.6"/><text x="490" y="241" text-anchor="middle" font-size="13" fill="#27231a">Ver todos os projetos de todas as</text><text x="490" y="257" text-anchor="middle" font-size="13" fill="#27231a">pessoas</text>
+<ellipse cx="490" cy="310" rx="210" ry="26" fill="#e3e6c9" stroke="#4a5a22" stroke-width="1.6"/><text x="490" y="307" text-anchor="middle" font-size="13" fill="#27231a">Convidar e remover pessoas de qualquer</text><text x="490" y="323" text-anchor="middle" font-size="13" fill="#27231a">projeto</text>
+<ellipse cx="490" cy="376" rx="210" ry="26" fill="#e3e6c9" stroke="#4a5a22" stroke-width="1.6"/><text x="490" y="381" text-anchor="middle" font-size="13" fill="#27231a">Apagar qualquer projeto</text>
+<ellipse cx="490" cy="442" rx="210" ry="26" fill="#e3e6c9" stroke="#4a5a22" stroke-width="1.6"/><text x="490" y="439" text-anchor="middle" font-size="13" fill="#27231a">Apagar evidências de qualquer pessoa do</text><text x="490" y="455" text-anchor="middle" font-size="13" fill="#27231a">projeto</text>
+<ellipse cx="970" cy="178" rx="210" ry="26" fill="#efe9d8" stroke="#a89d82" stroke-width="1.6" stroke-dasharray="6 4"/><text x="970" y="183" text-anchor="middle" font-size="13" fill="#8a8068">✗ Aprovar cadastros e definir perfis</text>
+<ellipse cx="970" cy="244" rx="210" ry="26" fill="#efe9d8" stroke="#a89d82" stroke-width="1.6" stroke-dasharray="6 4"/><text x="970" y="249" text-anchor="middle" font-size="13" fill="#8a8068">✗ Ajustar a cota de IA das pessoas</text>
+<ellipse cx="970" cy="310" rx="210" ry="26" fill="#efe9d8" stroke="#a89d82" stroke-width="1.6" stroke-dasharray="6 4"/><text x="970" y="315" text-anchor="middle" font-size="13" fill="#8a8068">✗ Ver a auditoria</text>
+<ellipse cx="970" cy="376" rx="210" ry="26" fill="#efe9d8" stroke="#a89d82" stroke-width="1.6" stroke-dasharray="6 4"/><text x="970" y="381" text-anchor="middle" font-size="13" fill="#8a8068">✗ Gerações sem limite</text>
+<g stroke="#27231a" stroke-width="2.4" fill="none"><circle cx="120" cy="271" r="13" fill="#fbf8f0"/><line x1="120" y1="284" x2="120" y2="323"/><line x1="96" y1="297" x2="144" y2="297"/><line x1="120" y1="323" x2="100" y2="355"/><line x1="120" y1="323" x2="140" y2="355"/></g><text x="120" y="377" text-anchor="middle" font-size="15" font-weight="700" fill="#27231a">Gerente de teste</text>
+<text x="30" y="566" font-size="13" fill="#625a46">Não acessa a Administração. A cota mensal de gerações com IA vale para ele também.</text>
+</svg>

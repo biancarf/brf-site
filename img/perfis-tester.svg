@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 656" width="1240" height="656" role="img" aria-labelledby="t d" font-family="Georgia,'DejaVu Serif',serif">
+<title id="t">Diagrama de casos de uso: perfil Tester</title><desc id="d">Executa os testes e registra defeitos. Não usa IA nem altera o que o analista montou. Pode: Abrir projetos compartilhados com ele; Ver plano, RTM, cenários, casos e dados; Executar caso: aprovar, reprovar ou bloquear; Anexar evidências (print e vídeo); Registrar defeitos; Baixar relatório e planilhas (.html, .xlsx, .csv). Não pode: Gerar documentos com IA; Editar casos e cenários; Importar documentos, Jira e Confluence; Criar ou apagar projetos; Convidar pessoas para o projeto; Administrar usuários e perfis.</desc>
+<rect width="1240" height="656" fill="#f2ebdb"/>
+<text x="30" y="44" font-size="26" font-weight="700" fill="#27231a">Perfil: Tester</text>
+<text x="30" y="72" font-size="14" fill="#625a46">Executa os testes e registra defeitos. Não usa IA nem altera o que o analista montou.</text>
+<rect x="250" y="96" width="960" height="500" fill="#fbf8f0" stroke="#27231a" stroke-width="1.5"/>
+<text x="264" y="118" font-size="12" fill="#625a46" letter-spacing="1.5" font-family="monospace">SISTEMA · TRACEBED</text>
+<text x="490" y="136" text-anchor="middle" font-size="13" font-weight="700" fill="#4a5a22" font-family="monospace" letter-spacing="1.5">PODE</text>
+<text x="970" y="136" text-anchor="middle" font-size="13" font-weight="700" fill="#9b2c1c" font-family="monospace" letter-spacing="1.5">NÃO PODE</text>
+<line x1="146" y1="330" x2="275" y2="178" stroke="#4a5a22" stroke-width="1.4"/>
+<line x1="146" y1="330" x2="275" y2="244" stroke="#4a5a22" stroke-width="1.4"/>
+<line x1="146" y1="330" x2="275" y2="310" stroke="#4a5a22" stroke-width="1.4"/>
+<line x1="146" y1="330" x2="275" y2="376" stroke="#4a5a22" stroke-width="1.4"/>
+<line x1="146" y1="330" x2="275" y2="442" stroke="#4a5a22" stroke-width="1.4"/>
+<line x1="146" y1="330" x2="275" y2="508" stroke="#4a5a22" stroke-width="1.4"/>
+<ellipse cx="490" cy="178" rx="210" ry="26" fill="#e3e6c9" stroke="#4a5a22" stroke-width="1.6"/><text x="490" y="183" text-anchor="middle" font-size="13" fill="#27231a">Abrir projetos compartilhados com ele</text>
+<ellipse cx="490" cy="244" rx="210" ry="26" fill="#e3e6c9" stroke="#4a5a22" stroke-width="1.6"/><text x="490" y="249" text-anchor="middle" font-size="13" fill="#27231a">Ver plano, RTM, cenários, casos e dados</text>
+<ellipse cx="490" cy="310" rx="210" ry="26" fill="#e3e6c9" stroke="#4a5a22" stroke-width="1.6"/><text x="490" y="307" text-anchor="middle" font-size="13" fill="#27231a">Executar caso: aprovar, reprovar ou</text><text x="490" y="323" text-anchor="middle" font-size="13" fill="#27231a">bloquear</text>
+<ellipse cx="490" cy="376" rx="210" ry="26" fill="#e3e6c9" stroke="#4a5a22" stroke-width="1.6"/><text x="490" y="381" text-anchor="middle" font-size="13" fill="#27231a">Anexar evidências (print e vídeo)</text>
+<ellipse cx="490" cy="442" rx="210" ry="26" fill="#e3e6c9" stroke="#4a5a22" stroke-width="1.6"/><text x="490" y="447" text-anchor="middle" font-size="13" fill="#27231a">Registrar defeitos</text>
+<ellipse cx="490" cy="508" rx="210" ry="26" fill="#e3e6c9" stroke="#4a5a22" stroke-width="1.6"/><text x="490" y="505" text-anchor="middle" font-size="13" fill="#27231a">Baixar relatório e planilhas (.html,</text><text x="490" y="521" text-anchor="middle" font-size="13" fill="#27231a">.xlsx, .csv)</text>
+<ellipse cx="970" cy="178" rx="210" ry="26" fill="#efe9d8" stroke="#a89d82" stroke-width="1.6" stroke-dasharray="6 4"/><text x="970" y="183" text-anchor="middle" font-size="13" fill="#8a8068">✗ Gerar documentos com IA</text>
+<ellipse cx="970" cy="244" rx="210" ry="26" fill="#efe9d8" stroke="#a89d82" stroke-width="1.6" stroke-dasharray="6 4"/><text x="970" y="249" text-anchor="middle" font-size="13" fill="#8a8068">✗ Editar casos e cenários</text>
+<ellipse cx="970" cy="310" rx="210" ry="26" fill="#efe9d8" stroke="#a89d82" stroke-width="1.6" stroke-dasharray="6 4"/><text x="970" y="315" text-anchor="middle" font-size="13" fill="#8a8068">✗ Importar documentos, Jira e Confluence</text>
+<ellipse cx="970" cy="376" rx="210" ry="26" fill="#efe9d8" stroke="#a89d82" stroke-width="1.6" stroke-dasharray="6 4"/><text x="970" y="381" text-anchor="middle" font-size="13" fill="#8a8068">✗ Criar ou apagar projetos</text>
+<ellipse cx="970" cy="442" rx="210" ry="26" fill="#efe9d8" stroke="#a89d82" stroke-width="1.6" stroke-dasharray="6 4"/><text x="970" y="447" text-anchor="middle" font-size="13" fill="#8a8068">✗ Convidar pessoas para o projeto</text>
+<ellipse cx="970" cy="508" rx="210" ry="26" fill="#efe9d8" stroke="#a89d82" stroke-width="1.6" stroke-dasharray="6 4"/><text x="970" y="513" text-anchor="middle" font-size="13" fill="#8a8068">✗ Administrar usuários e perfis</text>
+<g stroke="#27231a" stroke-width="2.4" fill="none"><circle cx="120" cy="304" r="13" fill="#fbf8f0"/><line x1="120" y1="317" x2="120" y2="356"/><line x1="96" y1="330" x2="144" y2="330"/><line x1="120" y1="356" x2="100" y2="388"/><line x1="120" y1="356" x2="140" y2="388"/></g><text x="120" y="410" text-anchor="middle" font-size="15" font-weight="700" fill="#27231a">Tester</text>
+<text x="30" y="632" font-size="13" fill="#625a46">O servidor recusa (403) geração com IA, integrações, criar e apagar projetos.</text>
+</svg>

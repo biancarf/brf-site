@@ -177,6 +177,13 @@ nav a[aria-current=page]{color:var(--blue)}
 .sistemas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
 .sistemas div{border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:grid;gap:4px}
 .sistemas span{color:var(--soft);font-size:15.5px}
+#perfis .perfil-fig{margin:28px 0 0}
+#perfis .perfil-fig img,.perfil-grid img{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line)}
+#perfis .perfil-fig figcaption{color:var(--soft);font-size:14.5px;margin-top:8px}
+.perfil-grid{display:grid;gap:12px;margin-top:20px}
+.perfil-grid details{border:1px solid var(--line);border-radius:12px;padding:12px 16px;background:var(--panel)}
+.perfil-grid summary{cursor:pointer;font-weight:600}
+.perfil-grid details[open] summary{margin-bottom:12px}
 @media(max-width:760px){.home-cards,.chamada,.sistemas,.prints{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){.hcard{transition:none}}
 .skip{position:fixed;left:12px;top:-60px;z-index:1000;padding:10px 16px;background:#111;color:#fff;font-weight:600;text-decoration:none}.skip:focus{top:0}
@@ -262,7 +269,7 @@ nav a[aria-current=page]{color:var(--blue)}
       <figure><img src="img/tracebed-arquitetura.jpg" alt="Tela de arquitetura de automação do TraceBed" loading="lazy"><figcaption>Arquitetura de automação (Page Object, Fixtures, Data Builder)</figcaption></figure>
       <figure><img src="img/tracebed-usabilidade.jpg" alt="Tela de usabilidade do TraceBed, com heurísticas e SUS" loading="lazy"><figcaption>Usabilidade: heurísticas, tarefas e SUS</figcaption></figure>
       <figure><img src="img/tracebed-auditoria.jpg" alt="Tela de auditoria e liberação do TraceBed, com veredito e critérios" loading="lazy"><figcaption>Auditoria e liberação: parecer por critérios</figcaption></figure>
-      <figure><img src="img/tracebed-cicd.jpg" alt="Pipeline de CI/CD do TraceBed no GitHub Actions" loading="lazy"><figcaption>CI/CD: 139 testes de servidor e 32 e2e, com deploy automático</figcaption></figure>
+      <figure><img src="img/tracebed-cicd.jpg" alt="Pipeline de CI/CD do TraceBed no GitHub Actions" loading="lazy"><figcaption>CI/CD: 140 testes de servidor e 33 e2e, com deploy automático</figcaption></figure>
     </div>
   </div>
 </section>
@@ -299,6 +306,20 @@ nav a[aria-current=page]{color:var(--blue)}
     </div>
   </div>
 </section>
+<section class="band cinza" id="perfis">
+  <div class="wrap">
+    <h2>Cada pessoa vê e faz o que o seu papel pede</h2>
+    <p class="lead" style="margin-top:12px">O administrador escolhe o perfil de cada pessoa. As regras valem no servidor, não só na tela. Abaixo, o diagrama de casos de uso (UML) de cada perfil.</p>
+    <figure class="perfil-fig"><img src="img/perfis-visao-geral.svg" alt="Visão geral dos perfis: o gerente faz tudo o que o analista faz, e o analista faz tudo o que o tester faz. O administrador é separado e cuida de pessoas e cota." width="1240" height="520" loading="lazy"><figcaption>Visão geral: cada perfil faz tudo o que o anterior faz, e mais.</figcaption></figure>
+    <div class="perfil-grid">
+      <details><summary>Tester: executa e registra</summary><img src="img/perfis-tester.svg" alt="Casos de uso do Tester: abrir projetos compartilhados, ver plano, RTM, cenários e casos, executar, anexar evidências, registrar defeitos e baixar relatórios. Não gera com IA, não edita, não cria projetos e não administra." width="1240" height="656" loading="lazy"></details>
+      <details><summary>Analista de teste: faz todo o trabalho de teste</summary><img src="img/perfis-analista.svg" alt="Casos de uso do Analista de teste: criar projetos, importar documentos, gerar com IA, editar, executar, exportar, gerar pacotes de automação, traduzir, UML, indicadores e convidar pessoas. Não vê projetos de outros sem convite e não administra." width="1240" height="986" loading="lazy"></details>
+      <details><summary>Gerente de teste: tudo do analista, mais a visão de todos os projetos</summary><img src="img/perfis-gerente.svg" alt="Casos de uso do Gerente de teste: tudo do analista, ver todos os projetos, convidar e remover pessoas, apagar projetos e evidências. Não acessa a Administração." width="1240" height="590" loading="lazy"></details>
+      <details><summary>Administrador: pessoas, cota e conta da IA</summary><img src="img/perfis-administrador.svg" alt="Casos de uso do Administrador: aprovar cadastros, definir perfis, ajustar a cota, bloquear usuários, ver a auditoria, configurar a conta da IA e acompanhar o consumo. Não vê projetos de outras pessoas." width="1240" height="722" loading="lazy"></details>
+    </div>
+    <p class="peq" style="margin-top:14px">Quem trabalha sozinho usa o perfil de gerente para ter todas as funções.</p>
+  </div>
+</section>
 <section class="band" id="documentos">
   <div class="wrap">
     <h2>Seus documentos</h2>
@@ -315,7 +336,7 @@ nav a[aria-current=page]{color:var(--blue)}
 <section class="band cinza" id="lista-completa">
   <div class="wrap">
     <h2>Lista completa de funcionalidades</h2>
-    <ul class="checks"><h3>Gera a partir dos documentos</h3><li>Documento de requisitos a partir de notas informais, com perguntas sobre o que falta</li><li>Plano de teste</li><li>Matriz de rastreabilidade (RTM)</li><li>Cenários com justificativa</li><li>Casos em Gherkin com nível de detalhe ajustável</li><li>Dados de teste</li><li>Análise de lacunas de cobertura</li><li>Perfis (tester, analista e gerente) e projetos compartilhados por equipe</li><li>Tradução PT↔EN dos documentos</li><li>Diagramas UML (atividades, casos de uso e sequência) em PlantUML e SVG</li><li>Pacote para testes mobile (Maestro e Appium)</li><li>Revisão de telas: português, pontuação e campos fora do lugar</li><li>Impacto da mudança: casos a reexecutar a partir dos requisitos alterados</li><li>Combinações pairwise, em CSV e Gherkin</li><h3>Execução e evidências</h3><li>Resultado por caso (aprovado, reprovado, bloqueado)</li><li>Versão e build testadas em cada execução</li><li>Histórico sem sobrescrever</li><li>Evidências em imagem e vídeo, cifradas, com SHA-256</li><li>Opção de exigir evidência para aprovar ou reprovar</li><li>Registro de defeitos ligado a caso, requisito e Jira, com marca de hotfix e texto padronizado para o Jira</li><li>Motivo do bloqueio em cada execução bloqueada</li><li>Resumo da daily e do relatório semanal</li><h3>Gestão da qualidade</h3><li>Indicadores com meta e OKR</li><li>Riscos e ações corretivas e preventivas</li><li>Auditoria por regra e parecer de liberação</li><li>Usabilidade: heurísticas, sessões e SUS</li><li>Arquitetura de automação modular</li><li>Relatórios de código e segurança com portão de qualidade</li><h3>Integrações e exportação</h3><li>CSV para Jira/Xray e tarefa do Jira por requisito</li><li>Leitura de Jira e Confluence</li><li>OpenAPI/Postman e esquema de banco (consultas SELECT)</li><li>Excel e relatório HTML</li><li>CSV para Zephyr Scale e TestRail</li><li>Pacote Playwright em TypeScript e importação de resultados JUnit</li><li>Avisos por webhook (n8n)</li><h3>Segurança e operação</h3><li>Cadastro aprovado por administrador</li><li>Documentos cifrados por usuário</li><li>Máscara de CPF, CNPJ, e-mail, telefone e cartão antes do envio à IA</li><li>Cota mensal de gerações</li><li>Registro de atividade</li></ul>
+    <ul class="checks"><h3>Gera a partir dos documentos</h3><li>Documento de requisitos a partir de notas informais, com perguntas sobre o que falta</li><li>Plano de teste</li><li>Matriz de rastreabilidade (RTM)</li><li>Cenários com justificativa</li><li>Casos em Gherkin com nível de detalhe ajustável</li><li>Dados de teste</li><li>Análise de lacunas de cobertura</li><li>Perfis (tester, analista e gerente) e projetos compartilhados por equipe</li><li>Tradução PT↔EN dos documentos</li><li>Diagramas UML (atividades, casos de uso e sequência) em PlantUML e SVG</li><li>Pacote para testes mobile (Maestro e Appium)</li><li>Revisão de telas: português, pontuação e campos fora do lugar</li><li>Impacto da mudança: casos a reexecutar a partir dos requisitos alterados</li><li>Combinações pairwise, em CSV e Gherkin</li><h3>Execução e evidências</h3><li>Resultado por caso (aprovado, reprovado, bloqueado)</li><li>Versão e build testadas em cada execução</li><li>Histórico sem sobrescrever</li><li>Evidências em imagem e vídeo, cifradas, com SHA-256</li><li>Opção de exigir evidência para aprovar ou reprovar</li><li>Registro de defeitos ligado a caso, requisito e Jira, com marca de hotfix e texto padronizado para o Jira</li><li>Motivo do bloqueio em cada execução bloqueada</li><li>Resumo da daily e do relatório semanal</li><h3>Gestão da qualidade</h3><li>Indicadores com meta e OKR</li><li>Riscos e ações corretivas e preventivas</li><li>Auditoria por regra e parecer de liberação</li><li>Usabilidade: heurísticas, sessões e SUS</li><li>Arquitetura de automação modular</li><li>Relatórios de código e segurança com portão de qualidade</li><h3>Integrações e exportação</h3><li>CSV para Jira/Xray e tarefa do Jira por requisito</li><li>Leitura de Jira e Confluence</li><li>OpenAPI/Postman e esquema de banco (consultas SELECT)</li><li>Excel e relatório HTML</li><li>CSV para Zephyr Scale e TestRail</li><li>Pacote Playwright em TypeScript e importação de resultados JUnit</li><li>Avisos por webhook (n8n)</li><h3>Segurança e operação</h3><li>Cadastro aprovado por administrador</li><li>Documentos cifrados por usuário</li><li>Máscara de CPF, CNPJ, e-mail, telefone e cartão antes do envio à IA</li><li>Cota mensal de gerações</li><li>Conta da IA configurável no painel do administrador (chave da API do cliente, cifrada)</li><li>Tokens de cada geração registrados, com consumo por mês e por pessoa</li><li>Registro de atividade</li></ul>
   </div>
 </section>
 <section class="band" id="demonstracao">
