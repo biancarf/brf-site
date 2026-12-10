@@ -1,23 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 986" width="1240" height="986" role="img" aria-labelledby="t d" font-family="Georgia,'DejaVu Serif',serif">
-<title id="t">Diagrama de casos de uso: perfil Analista de teste</title><desc id="d">Faz todo o trabalho de teste nos projetos que cria ou para os quais foi convidado. Pode: Criar projetos; Importar documentos, Jira, Confluence e Notion; Gerar plano, RTM, cenários e casos com IA (cota mensal); Editar casos e cenários; Executar casos e anexar evidências; Registrar defeitos; Exportar: Jira/Xray, Zephyr, TestRail, Gherkin; Gerar pacotes Playwright, Maestro, Appium e JMeter; Traduzir documentos e gerar UML; Ver indicadores, riscos e relatórios; Convidar pessoas e apagar os próprios projetos. Não pode: Ver projetos de outras pessoas sem convite; Administrar usuários e perfis; Gerações sem limite.</desc>
-<rect width="1240" height="986" fill="#f2ebdb"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 1184" width="1240" height="1184" role="img" aria-labelledby="t d" font-family="Georgia,'DejaVu Serif',serif">
+<title id="t">Diagrama de casos de uso: perfil Analista de teste</title><desc id="d">Faz todo o trabalho de teste nos projetos que cria ou para os quais foi convidado. Pode: Criar projetos; Importar documentos, Jira, Confluence e Notion; Gerar plano, RTM, cenários e casos com IA (cota mensal); Editar casos e cenários; Executar casos e anexar evidências; Registrar defeitos; Exportar: Jira/Xray, Zephyr, TestRail, Gherkin; Gerar pacotes Playwright, Maestro, Appium e JMeter; Traduzir documentos e gerar UML; Ver indicadores, riscos e relatórios; Comparar nova versão e montar a regressão; Aplicar a identidade da empresa nos documentos; Salvar e reabrir cópia do projeto (.json); Convidar pessoas e apagar os próprios projetos. Não pode: Ver projetos de outras pessoas sem convite; Administrar usuários e perfis; Gerações sem limite.</desc>
+<rect width="1240" height="1184" fill="#f2ebdb"/>
 <text x="30" y="44" font-size="26" font-weight="700" fill="#27231a">Perfil: Analista de teste</text>
 <text x="30" y="72" font-size="14" fill="#625a46">Faz todo o trabalho de teste nos projetos que cria ou para os quais foi convidado.</text>
-<rect x="250" y="96" width="960" height="830" fill="#fbf8f0" stroke="#27231a" stroke-width="1.5"/>
+<rect x="250" y="96" width="960" height="1028" fill="#fbf8f0" stroke="#27231a" stroke-width="1.5"/>
 <text x="264" y="118" font-size="12" fill="#625a46" letter-spacing="1.5" font-family="monospace">SISTEMA · TRACEBED</text>
 <text x="490" y="136" text-anchor="middle" font-size="13" font-weight="700" fill="#4a5a22" font-family="monospace" letter-spacing="1.5">PODE</text>
 <text x="970" y="136" text-anchor="middle" font-size="13" font-weight="700" fill="#9b2c1c" font-family="monospace" letter-spacing="1.5">NÃO PODE</text>
-<line x1="146" y1="495" x2="275" y2="178" stroke="#4a5a22" stroke-width="1.4"/>
-<line x1="146" y1="495" x2="275" y2="244" stroke="#4a5a22" stroke-width="1.4"/>
-<line x1="146" y1="495" x2="275" y2="310" stroke="#4a5a22" stroke-width="1.4"/>
-<line x1="146" y1="495" x2="275" y2="376" stroke="#4a5a22" stroke-width="1.4"/>
-<line x1="146" y1="495" x2="275" y2="442" stroke="#4a5a22" stroke-width="1.4"/>
-<line x1="146" y1="495" x2="275" y2="508" stroke="#4a5a22" stroke-width="1.4"/>
-<line x1="146" y1="495" x2="275" y2="574" stroke="#4a5a22" stroke-width="1.4"/>
-<line x1="146" y1="495" x2="275" y2="640" stroke="#4a5a22" stroke-width="1.4"/>
-<line x1="146" y1="495" x2="275" y2="706" stroke="#4a5a22" stroke-width="1.4"/>
-<line x1="146" y1="495" x2="275" y2="772" stroke="#4a5a22" stroke-width="1.4"/>
-<line x1="146" y1="495" x2="275" y2="838" stroke="#4a5a22" stroke-width="1.4"/>
+<line x1="146" y1="594" x2="275" y2="178" stroke="#4a5a22" stroke-width="1.4"/>
+<line x1="146" y1="594" x2="275" y2="244" stroke="#4a5a22" stroke-width="1.4"/>
+<line x1="146" y1="594" x2="275" y2="310" stroke="#4a5a22" stroke-width="1.4"/>
+<line x1="146" y1="594" x2="275" y2="376" stroke="#4a5a22" stroke-width="1.4"/>
+<line x1="146" y1="594" x2="275" y2="442" stroke="#4a5a22" stroke-width="1.4"/>
+<line x1="146" y1="594" x2="275" y2="508" stroke="#4a5a22" stroke-width="1.4"/>
+<line x1="146" y1="594" x2="275" y2="574" stroke="#4a5a22" stroke-width="1.4"/>
+<line x1="146" y1="594" x2="275" y2="640" stroke="#4a5a22" stroke-width="1.4"/>
+<line x1="146" y1="594" x2="275" y2="706" stroke="#4a5a22" stroke-width="1.4"/>
+<line x1="146" y1="594" x2="275" y2="772" stroke="#4a5a22" stroke-width="1.4"/>
+<line x1="146" y1="594" x2="275" y2="838" stroke="#4a5a22" stroke-width="1.4"/>
+<line x1="146" y1="594" x2="275" y2="904" stroke="#4a5a22" stroke-width="1.4"/>
+<line x1="146" y1="594" x2="275" y2="970" stroke="#4a5a22" stroke-width="1.4"/>
+<line x1="146" y1="594" x2="275" y2="1036" stroke="#4a5a22" stroke-width="1.4"/>
 <ellipse cx="490" cy="178" rx="210" ry="26" fill="#e3e6c9" stroke="#4a5a22" stroke-width="1.6"/><text x="490" y="183" text-anchor="middle" font-size="13" fill="#27231a">Criar projetos</text>
 <ellipse cx="490" cy="244" rx="210" ry="26" fill="#e3e6c9" stroke="#4a5a22" stroke-width="1.6"/><text x="490" y="241" text-anchor="middle" font-size="13" fill="#27231a">Importar documentos, Jira, Confluence e</text><text x="490" y="257" text-anchor="middle" font-size="13" fill="#27231a">Notion</text>
 <ellipse cx="490" cy="310" rx="210" ry="26" fill="#e3e6c9" stroke="#4a5a22" stroke-width="1.6"/><text x="490" y="307" text-anchor="middle" font-size="13" fill="#27231a">Gerar plano, RTM, cenários e casos com</text><text x="490" y="323" text-anchor="middle" font-size="13" fill="#27231a">IA (cota mensal)</text>
@@ -28,10 +31,13 @@
 <ellipse cx="490" cy="640" rx="210" ry="26" fill="#e3e6c9" stroke="#4a5a22" stroke-width="1.6"/><text x="490" y="637" text-anchor="middle" font-size="13" fill="#27231a">Gerar pacotes Playwright, Maestro,</text><text x="490" y="653" text-anchor="middle" font-size="13" fill="#27231a">Appium e JMeter</text>
 <ellipse cx="490" cy="706" rx="210" ry="26" fill="#e3e6c9" stroke="#4a5a22" stroke-width="1.6"/><text x="490" y="711" text-anchor="middle" font-size="13" fill="#27231a">Traduzir documentos e gerar UML</text>
 <ellipse cx="490" cy="772" rx="210" ry="26" fill="#e3e6c9" stroke="#4a5a22" stroke-width="1.6"/><text x="490" y="777" text-anchor="middle" font-size="13" fill="#27231a">Ver indicadores, riscos e relatórios</text>
-<ellipse cx="490" cy="838" rx="210" ry="26" fill="#e3e6c9" stroke="#4a5a22" stroke-width="1.6"/><text x="490" y="835" text-anchor="middle" font-size="13" fill="#27231a">Convidar pessoas e apagar os próprios</text><text x="490" y="851" text-anchor="middle" font-size="13" fill="#27231a">projetos</text>
+<ellipse cx="490" cy="838" rx="210" ry="26" fill="#e3e6c9" stroke="#4a5a22" stroke-width="1.6"/><text x="490" y="835" text-anchor="middle" font-size="13" fill="#27231a">Comparar nova versão e montar a</text><text x="490" y="851" text-anchor="middle" font-size="13" fill="#27231a">regressão</text>
+<ellipse cx="490" cy="904" rx="210" ry="26" fill="#e3e6c9" stroke="#4a5a22" stroke-width="1.6"/><text x="490" y="901" text-anchor="middle" font-size="13" fill="#27231a">Aplicar a identidade da empresa nos</text><text x="490" y="917" text-anchor="middle" font-size="13" fill="#27231a">documentos</text>
+<ellipse cx="490" cy="970" rx="210" ry="26" fill="#e3e6c9" stroke="#4a5a22" stroke-width="1.6"/><text x="490" y="967" text-anchor="middle" font-size="13" fill="#27231a">Salvar e reabrir cópia do projeto</text><text x="490" y="983" text-anchor="middle" font-size="13" fill="#27231a">(.json)</text>
+<ellipse cx="490" cy="1036" rx="210" ry="26" fill="#e3e6c9" stroke="#4a5a22" stroke-width="1.6"/><text x="490" y="1033" text-anchor="middle" font-size="13" fill="#27231a">Convidar pessoas e apagar os próprios</text><text x="490" y="1049" text-anchor="middle" font-size="13" fill="#27231a">projetos</text>
 <ellipse cx="970" cy="178" rx="210" ry="26" fill="#efe9d8" stroke="#a89d82" stroke-width="1.6" stroke-dasharray="6 4"/><text x="970" y="175" text-anchor="middle" font-size="13" fill="#8a8068">✗ Ver projetos de outras pessoas sem</text><text x="970" y="191" text-anchor="middle" font-size="13" fill="#8a8068">convite</text>
 <ellipse cx="970" cy="244" rx="210" ry="26" fill="#efe9d8" stroke="#a89d82" stroke-width="1.6" stroke-dasharray="6 4"/><text x="970" y="249" text-anchor="middle" font-size="13" fill="#8a8068">✗ Administrar usuários e perfis</text>
 <ellipse cx="970" cy="310" rx="210" ry="26" fill="#efe9d8" stroke="#a89d82" stroke-width="1.6" stroke-dasharray="6 4"/><text x="970" y="315" text-anchor="middle" font-size="13" fill="#8a8068">✗ Gerações sem limite</text>
-<g stroke="#27231a" stroke-width="2.4" fill="none"><circle cx="120" cy="469" r="13" fill="#fbf8f0"/><line x1="120" y1="482" x2="120" y2="521"/><line x1="96" y1="495" x2="144" y2="495"/><line x1="120" y1="521" x2="100" y2="553"/><line x1="120" y1="521" x2="140" y2="553"/></g><text x="120" y="575" text-anchor="middle" font-size="15" font-weight="700" fill="#27231a">Analista de teste</text>
-<text x="30" y="962" font-size="13" fill="#625a46">Quando é convidado para o projeto de outra pessoa, edita e executa nele, mas só o dono ou um gerente convida e apaga.</text>
+<g stroke="#27231a" stroke-width="2.4" fill="none"><circle cx="120" cy="568" r="13" fill="#fbf8f0"/><line x1="120" y1="581" x2="120" y2="620"/><line x1="96" y1="594" x2="144" y2="594"/><line x1="120" y1="620" x2="100" y2="652"/><line x1="120" y1="620" x2="140" y2="652"/></g><text x="120" y="674" text-anchor="middle" font-size="15" font-weight="700" fill="#27231a">Analista de teste</text>
+<text x="30" y="1160" font-size="13" fill="#625a46">Quando é convidado para o projeto de outra pessoa, edita e executa nele, mas só o dono ou um gerente convida e apaga.</text>
 </svg>
