@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ScreenVouch: capture, anote e compartilhe telas com segurança</title>
+<meta name="description" content="ScreenVouch captura região, janela, tela inteira e páginas com rolagem; anota, desfoca dados sensíveis, grava MP4 e GIF, copia texto (OCR) e gera link. Windows, 14 dias grátis.">
+<link rel="canonical" href="https://brf-qualityassurance.com.br/screenvouch.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="BRF Quality Assurance">
+<meta property="og:title" content="ScreenVouch: capture, anote e compartilhe telas com segurança">
+<meta property="og:description" content="ScreenVouch captura região, janela, tela inteira e páginas com rolagem; anota, desfoca dados sensíveis, grava MP4 e GIF, copia texto (OCR) e gera link. Windows, 14 dias grátis.">
+<meta property="og:url" content="https://brf-qualityassurance.com.br/screenvouch.html">
+<meta property="og:image" content="https://brf-qualityassurance.com.br/img/og-screenvouch.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="css/extra.css">
+<link rel="icon" type="image/png" href="img/brf.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE  site de produto, claro e profissional, de quem trabalha com qualidade de software
+   IDEA   a vitrine de um estúdio de software: o editor do ScreenVouch aberto é a peça principal
+   PICTURE tela real do editor do ScreenVouch com uma captura anotada de um projeto fictício
+   COLOUR branco, tinta #121a2e, azul da marca #3b6ef5, violeta #6d3df0 de apoio, faixa noturna #141d33 do app
+   TYPE   Figtree 800 nos títulos + Figtree no texto
+   LAYOUT título no alto, janela do app em largura total abaixo; no celular: título, app, botões */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1322);--ink:light-dark(#121a2e,#e8ecf6);--soft:light-dark(#566079,#a3adc4);--line:light-dark(#e2e6ef,#232c43);--panel:light-dark(#f4f6fb,#151d31);--blue:light-dark(#3b6ef5,#6d93ff);--violet:light-dark(#6d3df0,#9b7bff);--night:#141d33;--ok:light-dark(#15803d,#4ade80)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:var(--blue)}
+h1,h2,h3{font-weight:800;letter-spacing:-.02em;line-height:1.08;margin:0}
+h1{font-size:clamp(34px,5vw,52px);text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,40px);text-wrap:balance}
+h3{font-size:20px;line-height:1.25}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(44px,6vw,88px);padding-inline:max(5vw,16px)}
+.lead{font-size:18px;color:var(--soft);max-width:62ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:10px;font-weight:700;text-decoration:none;border:1.5px solid var(--blue);transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--violet);outline-offset:3px}
+.btn.cheio{background:var(--blue);color:#fff}
+.btn.vazio{color:var(--blue);background:transparent}
+.acoes{display:flex;flex-wrap:wrap;gap:12px}
+/* topo */
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.topo{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px max(5vw,16px);max-width:1340px;margin:0 auto;flex-wrap:wrap}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800;font-size:17px}
+.marca img{width:36px;height:36px;border-radius:9px}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:6px 0}
+nav a:hover{color:var(--blue)}
+/* abertura */
+.abre{padding-bottom:0}
+.abre .txt{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 48px;align-items:end;margin-bottom:36px}
+.abre .txt .acoes{justify-content:flex-end}
+.quem{margin-top:16px;color:var(--soft);font-size:15px}
+.quem b{color:var(--ink)}
+/* janela do app */
+.palco{background:linear-gradient(180deg,var(--bg) 0,var(--bg) 22%,var(--night) 22%);padding:0 max(5vw,16px) clamp(40px,5vw,72px)}
+.janela{max-width:1140px;margin:0 auto;border-radius:14px;overflow:hidden;background:#f3f5f9;color:#1f2937;box-shadow:0 30px 60px -30px rgba(10,20,50,.55);border:1px solid #d9dfeb}
+.barra{display:flex;align-items:center;gap:8px;padding:9px 14px;background:#fff;border-bottom:1px solid #e3e7ee;font-size:13px;color:#4b5563}
+.barra img{width:18px;height:18px;border-radius:5px}
+.barra span:last-child{margin-left:auto;letter-spacing:6px;color:#9ca3af}
+.app{display:grid;grid-template-columns:200px minmax(0,1fr);min-height:440px}
+.lat{background:var(--night);color:#b8c2d9;padding:16px 10px;font-size:13.5px}
+.lat .nome{display:flex;align-items:center;gap:8px;padding:0 6px 14px;color:#fff;font-weight:800;font-size:16px}
+.lat .nome img{width:30px;height:30px;border-radius:7px}
+.lat .nome small{display:block;font-weight:400;font-size:11px;color:#b8c2d9}
+.lat div.i{padding:7px 10px;border-radius:7px;white-space:nowrap}
+.lat div.i.on{background:#2a3a66;color:#fff;font-weight:700}
+.conteudo{padding:18px;display:grid;gap:14px;align-content:start}
+.conteudo h4{margin:0;font-size:19px;font-weight:800;color:#1f2937}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.kpi{background:#fff;border:1px solid #e3e7ee;border-radius:8px;padding:10px 12px;border-top:3px solid var(--c)}
+.kpi small{display:block;color:#6b7280;font-size:12px}
+.kpi b{font-size:clamp(17px,2vw,24px);white-space:nowrap}
+.duas{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:10px}
+.caixa{background:#fff;border:1px solid #e3e7ee;border-radius:8px;padding:12px 14px}
+.caixa h5{margin:0 0 8px;font-size:14px;font-weight:800}
+.disco{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:8px;align-items:center;font-size:12.5px;margin:7px 0}
+.trilho{height:8px;border-radius:5px;background:#eef1f6;overflow:hidden}
+.trilho i{display:block;height:100%;border-radius:5px;background:var(--c)}
+.cat{display:grid;grid-template-columns:6.5em minmax(0,1fr) 4.5em;gap:8px;align-items:center;font-size:12.5px;margin:6px 0}
+.cat span:last-child{text-align:right;color:#6b7280;white-space:nowrap}
+.atalhos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.atalhos div{background:#f5f7fc;border-radius:6px;padding:8px 10px;font-size:12.5px;font-weight:700}
+.atalhos div small{display:block;font-weight:400;color:#6b7280}
+.nota{color:#9aa5c0;font-size:13px;text-align:center;margin-top:12px}
+/* produtos */
+.prod{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:32px}
+.card{border:1px solid var(--line);border-radius:16px;padding:26px;display:grid;gap:14px;align-content:start;background:var(--bg)}
+.card .cab{display:flex;align-items:center;gap:14px}
+.card .cab img,.card .cab svg{width:56px;height:56px;border-radius:13px;flex:none}
+.selo{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border-radius:99px;background:color-mix(in srgb,var(--ok) 14%,transparent);color:var(--ok)}
+.selo.breve{background:color-mix(in srgb,var(--violet) 14%,transparent);color:var(--violet)}
+.card ul{margin:0;padding-left:20px;color:var(--soft)}
+.video{margin-top:32px;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;align-items:center}
+.video video{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);background:#0d1322;box-shadow:0 24px 48px -28px rgba(10,20,50,.5)}
+.video ul{margin:12px 0 0;padding-left:20px;color:var(--soft)}
+/* recursos */
+.cinza{background:var(--panel)}
+.grade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:32px}
+.rec{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:20px;display:grid;gap:8px;align-content:start}
+.rec svg{width:34px;height:34px}
+.rec p{color:var(--soft);font-size:15.5px}
+/* offline */
+.noite{background:var(--night);color:#e8ecf6}
+.noite .lead{color:#b8c2d9}
+.off{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.off ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.off li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:start}
+.off li::before{content:"✓";display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#2a3a66;color:#8fb0ff;font-weight:800}
+.rede{width:100%;height:auto;max-height:300px}
+/* passos */
+.passos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:32px;counter-reset:p}
+.passo{border-top:3px solid var(--blue);padding-top:16px;display:grid;gap:8px;align-content:start}
+.passo b{font-size:40px;line-height:1;color:var(--blue);font-weight:800}
+.passo p{color:var(--soft)}
+.req{margin-top:28px;color:var(--soft);font-size:15px}
+/* tracebed */
+.tb{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.fluxo{display:grid;gap:10px}
+.fluxo div{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-weight:600}
+.fluxo div span{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--violet);color:#fff;font-weight:800}
+.fluxo .seta{background:none;border:0;padding:0 0 0 22px;color:var(--soft);font-weight:500;font-size:14px}
+.destaque{border-left:4px solid var(--violet);padding:12px 16px;background:var(--panel);border-radius:0 10px 10px 0;margin-top:18px}
+/* sobre e contato */
+.sobre{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+.contato{display:grid;gap:12px}
+.ct{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:14px;text-decoration:none;color:var(--ink)}
+.ct:hover{border-color:var(--blue)}
+.ct span{display:grid;place-items:center;width:44px;height:44px;border-radius:10px;background:color-mix(in srgb,var(--blue) 12%,transparent);color:var(--blue);font-weight:800}
+.ct small{display:block;color:var(--soft)}
+.ct b{overflow-wrap:anywhere}
+footer{background:var(--night);color:#9aa5c0;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center}
+footer a{color:#c8d3f0}
+@media(max-width:900px){.grade{grid-template-columns:repeat(2,minmax(0,1fr))}.app{grid-template-columns:150px minmax(0,1fr)}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.video,.abre .txt,.off,.tb,.sobre,.prod{grid-template-columns:minmax(0,1fr)}.abre .txt .acoes{justify-content:flex-start}.duas{grid-template-columns:minmax(0,1fr)}.passos{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.grade{grid-template-columns:minmax(0,1fr)}.app{grid-template-columns:minmax(0,1fr)}.lat{display:none}nav{gap:2px 14px}nav a{font-size:14px}.palco{background:linear-gradient(180deg,var(--bg) 0,var(--bg) 10%,var(--night) 10%)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+/* páginas */
+nav a[aria-current=page]{color:var(--blue)}
+.home-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:36px}
+.hcard{border:1px solid var(--line);border-radius:18px;overflow:hidden;display:grid;grid-template-rows:auto 1fr;background:var(--bg);text-decoration:none;color:var(--ink);transition:transform .2s,box-shadow .2s}
+.hcard:hover{transform:translateY(-3px);box-shadow:0 22px 44px -28px rgba(10,20,50,.45)}
+.hcard .vitrine{aspect-ratio:16/9;background:var(--night);display:grid;place-items:center;overflow:hidden}
+.hcard .vitrine img{width:100%;height:100%;object-fit:cover}
+.hcard .vitrine svg{width:86%;height:auto}
+.hcard .corpo{padding:24px;display:grid;gap:12px;align-content:start}
+.hcard .cab{display:flex;align-items:center;gap:14px}
+.hcard .cab img,.hcard .cab svg{width:52px;height:52px;border-radius:12px;flex:none}
+.hcard p{color:var(--soft)}
+.hcard .btn{justify-self:start;margin-top:6px}
+.topo-prod{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center}
+.topo-prod>img,.topo-prod>svg{width:clamp(64px,8vw,96px);height:auto;border-radius:20px}
+.topo-prod .sub{font-size:clamp(18px,2vw,22px);font-weight:600;color:var(--soft);margin-top:6px}
+.prod-abre{padding-bottom:28px}
+.prod-abre .acoes{margin-top:24px}
+.migalha{font-size:14px;color:var(--soft);margin-bottom:18px}
+.migalha a{color:var(--soft)}
+.chamada{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+.prints{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:32px}
+.prints figure{margin:0;display:grid;gap:8px}
+.prints img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);box-shadow:0 18px 36px -26px rgba(10,20,50,.5)}
+.prints figcaption{color:var(--soft);font-size:14.5px}
+.tb+.video{margin-top:44px}
+.sistemas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.sistemas div{border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:grid;gap:4px}
+.sistemas span{color:var(--soft);font-size:15.5px}
+@media(max-width:760px){.home-cards,.chamada,.sistemas,.prints{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.hcard{transition:none}}
+.skip{position:fixed;left:12px;top:-60px;z-index:1000;padding:10px 16px;background:#111;color:#fff;font-weight:600;text-decoration:none}.skip:focus{top:0}
+.janela>img{width:100%;height:auto}
+.feat h3{font-size:22px}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo-principal">Pular para o conteúdo</a>
+<header>
+  <div class="topo">
+    <a class="marca" href="index.html"><img src="img/brf.png" alt="Logo BRF">BRF Quality Assurance</a>
+    <nav aria-label="Páginas">
+      <a href="index.html">Início</a>
+      <a href="sortdeck.html">SortDeck</a>
+      <a href="tracebed.html">TraceBed</a>
+      <a href="screenvouch.html" aria-current=page>ScreenVouch</a>
+      <a href="index.html#sobre">Sobre</a>
+      <a href="index.html#contato">Contato</a>
+      <a class="btn-topo" href="tracebed.html#demonstracao">Agendar demonstração</a>
+    </nav>
+  </div>
+</header>
+<main id="conteudo-principal" tabindex="-1">
+<section class="band prod-abre">
+  <div class="wrap">
+    <p class="migalha"><a href="index.html">Início</a> › ScreenVouch</p>
+    <div class="topo-prod">
+      <img src="img/screenvouch-icone.png" alt="Ícone do ScreenVouch" width="192" height="192">
+      <div><h1>ScreenVouch</h1><p class="sub">Capture, anote e compartilhe telas com segurança</p></div>
+    </div>
+    <p class="lead" style="margin-top:18px">Capture uma região, uma janela, a tela inteira ou uma página longa com rolagem. Destaque o que importa, proteja os dados sensíveis e só então salve, copie ou gere o link. Feito por quem registra bugs todos os dias.</p>
+    <div class="acoes">
+      <a class="btn cheio" href="#teste">Testar grátis por 14 dias</a>
+      <a class="btn vazio" href="#recursos">Ver os recursos</a>
+    </div>
+  </div>
+</section>
+<div class="palco" aria-label="Tela do ScreenVouch">
+  <div class="janela">
+    <div class="barra"><img src="img/screenvouch-icone.png" alt=""><span>ScreenVouch by BRF</span><span>— ▢ ✕</span></div>
+    <img src="img/screenvouch-editor.jpg" alt="Editor do ScreenVouch com uma captura anotada: CPF pixelizado, passos numerados, retângulo, seta, marca-texto e texto explicativo" width="1300" height="830" loading="eager">
+  </div>
+  <p class="nota">Tela real do editor do ScreenVouch 4.0, com uma página fictícia de exemplo.</p>
+</div>
+
+<section class="band cinza" id="recursos">
+  <div class="wrap">
+    <h2>O que o ScreenVouch faz</h2>
+    <p class="lead" style="margin-top:12px">Da captura ao link compartilhado, sem trocar de programa e sem expor o que não deve.</p>
+    <div class="grade">
+      <div class="rec"><svg viewBox="0 0 34 34" style="color:var(--blue)" aria-hidden="true"><path d="M5 11V5h6M23 5h6v6M29 23v6h-6M11 29H5v-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="11" y="11" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Captura do seu jeito</h3><p>Região, janela, tela inteira ou todas as telas. A tela fica parada enquanto você escolhe, com lupa, coordenadas e conta-gotas.</p></div>
+      <div class="rec"><svg viewBox="0 0 34 34" style="color:var(--blue)" aria-hidden="true"><rect x="8" y="3" width="18" height="28" rx="3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 10v12M13 18l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Página inteira com rolagem</h3><p>Páginas longas, conversas e tabelas numa só imagem: o ScreenVouch rola sozinho e emenda, com cabeçalho e rodapé fixos uma única vez.</p></div>
+      <div class="rec"><svg viewBox="0 0 34 34" style="color:var(--blue)" aria-hidden="true"><path d="M22 5l7 7-15 15H7v-7z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M19 8l7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Editor completo</h3><p>Caneta, marca-texto, setas, formas, texto, passos numerados, borracha e recorte, com desfazer e refazer.</p></div>
+      <div class="rec"><svg viewBox="0 0 34 34" style="color:var(--blue)" aria-hidden="true"><rect x="5" y="9" width="24" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 14h4M15 14h4M21 14h4M9 20h4M15 20h4M21 20h4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Dados sensíveis protegidos</h3><p>Desfoque ou pixelize CPF, senhas, e-mails e dados de clientes antes de salvar ou enviar.</p></div>
+      <div class="rec"><svg viewBox="0 0 34 34" style="color:var(--blue)" aria-hidden="true"><rect x="4" y="8" width="20" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 14l6-4v14l-6-4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="11" cy="17" r="2.5" fill="currentColor"/></svg><h3>Vídeo e GIF</h3><p>Grave bugs e tutoriais em MP4 ou GIF, com os cliques destacados. A barra de controle não aparece na gravação.</p></div>
+      <div class="rec"><svg viewBox="0 0 34 34" style="color:var(--blue)" aria-hidden="true"><path d="M5 10V5h5M24 5h5v5M29 24v5h-5M10 29H5v-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 13h12M11 17h12M11 21h7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Texto da imagem (OCR)</h3><p>Copie o texto de qualquer captura usando o reconhecimento de texto do próprio Windows.</p></div>
+      <div class="rec"><svg viewBox="0 0 34 34" style="color:var(--blue)" aria-hidden="true"><path d="M9 24a6 6 0 0 1 .5-12A8 8 0 0 1 25 11a6.5 6.5 0 0 1 1 13z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 15v8M13.5 18.5 17 15l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Destino em um clique</h3><p>Pasta do computador, pasta da nuvem (OneDrive, Google Drive, Dropbox), link público ou área de transferência.</p></div>
+      <div class="rec"><svg viewBox="0 0 34 34" style="color:var(--blue)" aria-hidden="true"><rect x="3" y="9" width="28" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 14h2M13 14h2M18 14h2M23 14h3M9 20h16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Atalhos do seu jeito</h3><p>Print Screen e todos os atalhos configuráveis, inclusive os do editor. Nomes e pastas automáticos por data.</p></div>
+      <div class="rec"><svg viewBox="0 0 34 34" style="color:var(--blue)" aria-hidden="true"><path d="M4 28h26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 24V8M6 8h4M6 13h3M6 18h4M6 23h3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 21l4-11 4 11M16.5 17h5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Marca d'água e régua</h3><p>Texto ou logotipo nas capturas e nos vídeos. E uma régua para medir distâncias na tela, em pixels.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Pensado para o dia a dia de QA</h2>
+    <div class="feats">
+      <div class="feat">
+        <img src="img/screenvouch-selecao.jpg" alt="Seleção de uma região da tela com a medida em pixels e a lupa" width="1240" height="700" loading="lazy">
+        <div><h3>Selecione com precisão</h3><p>A tela congela enquanto você escolhe a área. A medida aparece em pixels, a lupa mostra coordenadas e cor, e um clique captura a janela inteira. A última área pode ficar guardada para comparar o antes e o depois de uma correção.</p></div>
+      </div>
+      <div class="feat">
+        <img src="img/screenvouch-opcoes-destino.jpg" alt="Opções de destino: local e link, só local, só nuvem, só link, local e nuvem, área de transferência" width="700" height="640" loading="lazy">
+        <div><h3>Você escolhe para onde vai</h3><p>Escolha um perfil de destino: só no computador, só na nuvem, só o link público, os dois juntos ou apenas a área de transferência. Com o botão <b>Concluir</b>, nada sai do computador antes de você terminar a edição.</p></div>
+      </div>
+      <div class="feat">
+        <img src="img/screenvouch-opcoes-atalhos.jpg" alt="Opções de teclas de atalho com caixa para ligar ou desligar cada atalho" width="700" height="640" loading="lazy">
+        <div><h3>Atalhos e opções do seu jeito</h3><p>Defina o que o Print Screen faz, ligue ou desligue cada atalho e troque os atalhos do editor. Formato PNG ou JPEG, nomes automáticos, marca d'água, proxy e muito mais.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band noite">
+  <div class="wrap off">
+    <div>
+      <h2>Nada sai sem você decidir</h2>
+      <p class="lead" style="margin-top:14px">Capturas de tela costumam ter dados de clientes, senhas e informações internas. O ScreenVouch foi feito para que nada disso vaze por descuido.</p>
+      <ul style="margin-top:22px">
+        <li>As capturas ficam no seu computador, a menos que você escolha um destino na nuvem ou o link</li>
+        <li>Com o Concluir, o envio só acontece depois da edição e do desfoque</li>
+        <li>O reconhecimento de texto (OCR) roda no próprio Windows</li>
+        <li>Sem cadastro e sem login: a licença confere só a chave e um código do computador</li>
+      </ul>
+    </div>
+    <svg class="rede" viewBox="0 0 420 300" role="img" aria-label="Janela com um dado pixelizado e um escudo de proteção">
+      <rect x="60" y="50" width="260" height="190" rx="14" fill="#22305a"/>
+      <rect x="60" y="50" width="260" height="30" rx="14" fill="#2a3a66"/><rect x="60" y="66" width="260" height="14" fill="#2a3a66"/>
+      <circle cx="80" cy="65" r="5" fill="#f87171"/><circle cx="96" cy="65" r="5" fill="#fbbf24"/><circle cx="112" cy="65" r="5" fill="#4ade80"/>
+      <rect x="84" y="100" width="120" height="10" rx="5" fill="#8fa8ff"/>
+      <g fill="#4b5d93"><rect x="84" y="126" width="18" height="18"/><rect x="104" y="126" width="18" height="18" fill="#6d7fb8"/><rect x="124" y="126" width="18" height="18"/><rect x="144" y="126" width="18" height="18" fill="#3a4a78"/><rect x="164" y="126" width="18" height="18" fill="#6d7fb8"/><rect x="184" y="126" width="18" height="18"/></g>
+      <rect x="84" y="160" width="170" height="10" rx="5" fill="#a8bcff"/><rect x="84" y="182" width="140" height="10" rx="5" fill="#a8bcff"/>
+      <rect x="80" y="120" width="128" height="30" rx="4" fill="none" stroke="#f87171" stroke-width="3"/>
+      <g transform="translate(300 170)"><path d="M0-58 48-40v34C48 24 26 44 0 54-26 44-48 24-48-6v-34z" fill="#3b6ef5"/><path d="M-20 0 -4 16 24-16" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></g>
+    </svg>
+  </div>
+</section>
+
+<section class="band" id="teste">
+  <div class="wrap">
+    <h2>Como começar a usar</h2>
+    <div class="passos">
+      <div class="passo"><b>1</b><h3>Peça o ScreenVouch</h3><p>Escreva por e-mail ou WhatsApp e receba o ScreenVouch para Windows: um único arquivo, sem instalação.</p></div>
+      <div class="passo"><b>2</b><h3>Use 14 dias grátis</h3><p>Abra e use. O teste começa sozinho, com todos os recursos liberados, sem cadastro e sem cartão.</p></div>
+      <div class="passo"><b>3</b><h3>Ative a licença</h3><p>Gostou? Receba a sua chave e cole em <strong>Licença…</strong>, no ícone perto do relógio. Cada licença vale para 2 computadores.</p></div>
+    </div>
+    <div class="acoes" style="margin-top:28px">
+      <a class="btn cheio" href="https://wa.me/5548991826400?text=Ol%C3%A1%2C%20Bianca!%20Quero%20testar%20o%20ScreenVouch%20gr%C3%A1tis%20por%2014%20dias.">Pedir pelo WhatsApp</a>
+      <a class="btn vazio" href="mailto:biancarfranca@gmail.com?subject=Teste%20gr%C3%A1tis%20do%20ScreenVouch">Pedir por e-mail</a>
+    </div>
+    <div class="sistemas">
+      <div><b>Windows 10 e 11</b><span>Computadores de 64 bits. Todos os recursos, inclusive vídeo, GIF e OCR.</span></div>
+      <div><b>Sem instalação</b><span>Um único arquivo ScreenVouch.exe. Fica no ícone perto do relógio e responde ao Print Screen.</span></div>
+      <div><b>2 computadores por licença</b><span>Trocou de computador? Desative no antigo e ative no novo, sem falar com ninguém.</span></div>
+    </div>
+    <p class="req">Licença de uso por computador. WhatsApp (48) 99182-6400 • biancarfranca@gmail.com</p>
+  </div>
+</section>
+
+</main>
+<footer class="band" style="padding-block:28px">
+  <div class="wrap">
+    <span>© 2026 Bianca Rocha França (BRF). Todos os direitos reservados.</span>
+    <span><a href="mailto:biancarfranca@gmail.com">biancarfranca@gmail.com</a> • WhatsApp (48) 99182-6400</span>
+    <span class="links"><a href="privacidade.html">Política de privacidade</a><a href="termos.html">Termos de uso</a></span>
+  </div>
+</footer>
+</body>
+</html>
