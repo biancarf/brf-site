@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Política de privacidade | BRF Quality Assurance</title>
-<meta name="description" content="Como o site da BRF e o TraceBed tratam dados pessoais, conforme a LGPD.">
+<meta name="description" content="Como o site da BRF, o TraceBed, o ScreenVouch e o RetroSpec tratam dados pessoais, conforme a LGPD.">
 <link rel="canonical" href="https://brf-qualityassurance.com.br/privacidade.html">
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="BRF Quality Assurance">
-<meta property="og:title" content="Política de privacidade"><meta property="og:description" content="Como o site da BRF e o TraceBed tratam dados pessoais, conforme a LGPD."><meta property="og:url" content="https://brf-qualityassurance.com.br/privacidade.html">
+<meta property="og:title" content="Política de privacidade"><meta property="og:description" content="Como o site da BRF, o TraceBed, o ScreenVouch e o RetroSpec tratam dados pessoais, conforme a LGPD."><meta property="og:url" content="https://brf-qualityassurance.com.br/privacidade.html">
 <meta property="og:image" content="https://brf-qualityassurance.com.br/img/og-home.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <link rel="icon" type="image/png" href="img/brf.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -35,8 +35,8 @@
 <main id="conteudo-principal" tabindex="-1">
 <section class="band"><div class="texto">
 <h1>Política de privacidade</h1>
-<p class="data">Última atualização: 10/12/2026</p>
-<p>Esta política explica quais dados pessoais o site brf-qualityassurance.com.br, o TraceBed e o ScreenVouch tratam, para que e por quanto tempo, conforme a Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018).</p>
+<p class="data">Última atualização: 11/12/2026</p>
+<p>Esta política explica quais dados pessoais o site brf-qualityassurance.com.br, o TraceBed, o ScreenVouch e o RetroSpec tratam, para que e por quanto tempo, conforme a Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018).</p>
 <h2>Quem é a responsável</h2>
 <p>Bianca Rocha França (BRF Quality Assurance), Florianópolis/SC. Contato para qualquer assunto de privacidade: <a href="mailto:biancarfranca@gmail.com">biancarfranca@gmail.com</a>.</p>
 <h2>Dados tratados no site</h2>
@@ -52,8 +52,14 @@
 <li><b>Link público (opcional):</b> quando você escolhe gerar um link, a imagem é enviada ao serviço escolhido nas opções (ImgBB ou Imgur, com a sua chave) e fica acessível a quem tiver o link. Desfoque dados sensíveis antes de enviar.</li>
 <li><b>Pasta da nuvem (opcional):</b> o ScreenVouch só salva na pasta do OneDrive, Google Drive ou Dropbox do seu computador. O envio é feito pelo aplicativo da nuvem, conforme a sua conta.</li>
 <li><b>Reconhecimento de texto (OCR):</b> roda no próprio Windows, sem envio da imagem.</li></ul>
+<h2>Dados tratados no RetroSpec</h2>
+<p>O RetroSpec é um aplicativo para Windows que roda no computador do analista. Os projetos, os prints das telas, os requisitos, os diagramas e os documentos gerados ficam numa pasta escolhida por você e não chegam até nós.</p>
+<ul><li><b>Sistema explorado:</b> o RetroSpec lê e registra o que aparece nas telas do sistema analisado (títulos, campos, botões, mensagens e prints). Se o ambiente de teste tiver dados reais de pessoas, eles podem aparecer nos prints e nos documentos. Prefira ambientes com dados fictícios ou anonimizados.</li>
+<li><b>Login no sistema explorado:</b> é feito por você, na janela que a ferramenta abre. O RetroSpec não grava usuário nem senha desse sistema.</li>
+<li><b>Chave da IA (opcional):</b> a sua chave da API da Anthropic fica guardada no cofre de credenciais do Windows ou, se ele não estiver disponível, num arquivo protegido na sua pasta de usuário.</li></ul>
 <h2>Uso de inteligência artificial</h2>
 <p>Para gerar a documentação, o texto dos documentos que você envia é transmitido à API da Anthropic (Claude) no momento da geração. Antes do envio, o TraceBed troca por marcadores o que reconhece como CPF, CNPJ, cartão, e-mail e telefone (a opção pode ser desligada; nomes e endereços não são detectados). Envie apenas documentos que a sua empresa autorizou. A demonstração interativa usa um projeto fictício e não envia nada para a IA.</p>
+<p>No RetroSpec, a IA é opcional e usa a chave do próprio usuário. Quando ligada, o aplicativo envia diretamente à API da Anthropic (Claude) o texto das telas exploradas (títulos, endereços, nomes de campos e botões, mensagens) e, se a opção “Enviar o print da tela” estiver marcada, as imagens das telas. Esses dados vão do seu computador para a Anthropic, sob a sua conta, sem passar por nós. Com a IA desligada, nada é enviado: a ferramenta funciona no modo heurístico, só no seu computador.</p>
 <h2>Base legal</h2>
 <p>Execução do serviço que você pediu (criar e usar a conta, receber uma demonstração) e, para segurança e prevenção de abuso, o legítimo interesse. Quando for preciso, pediremos o seu consentimento.</p>
 <h2>Por quanto tempo guardamos</h2>
@@ -61,7 +67,7 @@
 <li>Conta: enquanto ela estiver ativa. Projetos e evidências ficam até você excluí-los.</li>
 <li>Licenças do ScreenVouch: enquanto a licença existir. Ao desativar um computador, o registro dele é removido do serviço de licenças.</li></ul>
 <h2>Com quem compartilhamos</h2>
-<p>Não vendemos dados. Os dados passam apenas por quem opera o serviço: a hospedagem do TraceBed (Fly.io), o serviço de e-mail usado nas mensagens da conta e a Anthropic, na geração descrita acima. No ScreenVouch, a chave e o código do computador passam pelo serviço de licenças (Keygen), e as imagens só vão ao ImgBB ou ao Imgur quando você gera um link.</p>
+<p>Não vendemos dados. Os dados passam apenas por quem opera o serviço: a hospedagem do TraceBed (Fly.io), o serviço de e-mail usado nas mensagens da conta e a Anthropic, na geração descrita acima. No ScreenVouch, a chave e o código do computador passam pelo serviço de licenças (Keygen), e as imagens só vão ao ImgBB ou ao Imgur quando você gera um link. No RetroSpec, nada é compartilhado conosco; com a IA ligada, os dados das telas vão do seu computador para a Anthropic, pela sua conta.</p>
 <h2>Seus direitos</h2>
 <p>Você pode pedir confirmação de que tratamos seus dados, acesso, correção, anonimização, portabilidade, exclusão e informações sobre o compartilhamento, e pode retirar o consentimento. Escreva para <a href="mailto:biancarfranca@gmail.com">biancarfranca@gmail.com</a>. Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).</p>
 <h2>Segurança</h2>
