@@ -215,9 +215,9 @@ nav a[aria-current=page]{color:var(--blue)}
     <p class="migalha"><a href="index.html">Início</a> › RetroSpec</p>
     <div class="topo-prod">
       <img src="img/retrospec-icone.png" alt="Ícone do RetroSpec" width="192" height="192">
-      <div><h1>RetroSpec</h1><p class="sub">Requisitos, diagramas e manual de sistemas legados, por engenharia reversa</p></div>
+      <div><h1>RetroSpec</h1><p class="sub">Requisitos, diagramas, manual e telas no Figma de sistemas legados, por engenharia reversa</p></div>
     </div>
-    <p class="lead" style="margin-top:18px">Sistema antigo, sem levantamento de requisitos e com as regras escondidas no código? O RetroSpec usa o sistema como um usuário, em ambiente de teste, e descreve o que encontra: regras de negócio, requisitos, diagramas e o manual do usuário. Tudo com evidência, e nada vale antes da validação do analista ou do PO.</p>
+    <p class="lead" style="margin-top:18px">Sistema antigo, sem levantamento de requisitos e com as regras escondidas no código? O RetroSpec usa o sistema como um usuário, em ambiente de teste, e descreve o que encontra: regras de negócio, requisitos, diagramas, o manual do usuário e as telas no formato do Figma. Cada item aponta a prova e diz o grau de certeza, e nada vale antes da validação do analista ou do PO.</p>
     <div class="acoes">
       <a class="btn cheio" href="#piloto">Quero participar do piloto</a>
       <a class="btn vazio" href="#video">Ver o vídeo</a>
@@ -227,9 +227,9 @@ nav a[aria-current=page]{color:var(--blue)}
 <div class="palco" aria-label="Tela do RetroSpec">
   <div class="janela">
     <div class="barra"><img src="img/retrospec-icone.png" alt=""><span>RetroSpec by BRF</span><span>— ▢ ✕</span></div>
-    <img src="img/retrospec-requisitos.jpg" alt="Painel de validação do RetroSpec: lista de requisitos inferidos do sistema de exemplo, com status, e o detalhe de uma regra de negócio aprovada pelo PO" width="1400" height="875" loading="eager">
+    <img src="img/retrospec-requisitos.jpg" alt="Painel de validação do RetroSpec: lista de requisitos com a coluna Certeza (Confirmado ou Inferido) e o detalhe de uma regra aprovada, com as provas: a mensagem na tela e a chamada de rede que a confirmou" width="1400" height="875" loading="eager">
   </div>
-  <p class="nota">Tela real do RetroSpec 0.2, com o sistema legado fictício de exemplo SisBib.</p>
+  <p class="nota">Tela real do RetroSpec 0.6, com o sistema legado fictício de exemplo SisBib.</p>
 </div>
 
 <section class="band cinza" id="recursos">
@@ -242,9 +242,9 @@ nav a[aria-current=page]{color:var(--blue)}
         Seu navegador não reproduz vídeos. <a href="videos/retrospec-demo.mp4">Baixe o vídeo</a>.
       </video>
       <div>
-        <h3>Veja o RetroSpec em 1 minuto</h3>
-        <p style="margin-top:8px;color:var(--soft)">Telas reais da versão 0.2, com o sistema fictício SisBib:</p>
-        <ul><li>A IA explorando e testando formulários</li><li>Travas de segurança e evidências por tela</li><li>Requisitos e validação do PO</li><li>Diagramas, manual e exportação</li></ul>
+        <h3>Veja o RetroSpec em 1min20</h3>
+        <p style="margin-top:8px;color:var(--soft)">Telas reais da versão 0.6, com o sistema fictício SisBib:</p>
+        <ul><li>Exploração, captura de rede e travas de segurança</li><li>Prova e certeza de cada requisito</li><li>Aprofundar uma tela e perguntar às evidências</li><li>Cobertura, código do front-end e comparação de versões</li><li>Telas no Figma e casos de teste no TraceBed</li></ul>
       </div>
     </div>
     <div class="grade">
@@ -256,7 +256,13 @@ nav a[aria-current=page]{color:var(--blue)}
       <div class="rec"><svg viewBox="0 0 34 34" style="color:var(--blue)" aria-hidden="true"><path d="M6 17l7 7 15-15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Painel de validação</h3><p>O analista ou PO aprova, ajusta ou rejeita cada item, com comentário e histórico. Regerar não apaga o que já foi validado.</p></div>
       <div class="rec"><svg viewBox="0 0 34 34" style="color:var(--blue)" aria-hidden="true"><rect x="4" y="5" width="10" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="20" y="5" width="10" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="12" y="22" width="10" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 12v5h16v-5M17 17v5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Diagramas</h3><p>Casos de uso, atividades, sequência, estados, navegação e modelo de dados inferido. Gere ou desenhe e edite em Mermaid.</p></div>
       <div class="rec"><svg viewBox="0 0 34 34" style="color:var(--blue)" aria-hidden="true"><path d="M6 6h9a3 3 0 0 1 3 3v19a3 3 0 0 0-3-3H6zM28 6h-7a3 3 0 0 0-3 3v19a3 3 0 0 1 3-3h7z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Manual do usuário</h3><p>Por módulo e tela: para que serve, como acessar, print, passo a passo, campos, mensagens e o fluxo da tarefa.</p></div>
-      <div class="rec"><svg viewBox="0 0 34 34" style="color:var(--blue)" aria-hidden="true"><path d="M17 4v16M11 14l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 22v6h24v-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Exporta tudo</h3><p>Word, PDF, Excel e HTML, com a versão oficial só dos itens aprovados. Diagramas em PNG, SVG e fonte Mermaid.</p></div>
+      <div class="rec"><svg viewBox="0 0 34 34" style="color:var(--blue)" aria-hidden="true"><path d="M17 4v16M11 14l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 22v6h24v-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Exporta tudo</h3><p>Word, PDF, Excel e HTML, com a versão oficial só dos itens aprovados. Diagramas em PNG, SVG e Mermaid. Markdown, JSON e CSV para versionar no Git.</p></div>
+      <div class="rec"><svg viewBox="0 0 34 34" style="color:var(--blue)" aria-hidden="true"><path d="M5 17h6l3-8 6 16 3-8h6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Captura de rede</h3><p>Em sistemas web, as chamadas que o sistema faz viram contratos de dados: o que envia, o que devolve, status e mensagens do servidor. Sem senhas, tokens, cookies ou dados pessoais.</p></div>
+      <div class="rec"><svg viewBox="0 0 34 34" style="color:var(--blue)" aria-hidden="true"><path d="M17 4l11 4v8c0 7-5 12-11 14C11 28 6 23 6 16V8z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 17l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Prova e grau de certeza</h3><p>Cada requisito aponta a prova (tela, passo, chamada de rede ou código) e diz se é Confirmado, Inferido ou Opaco. A cobertura mostra o que ficou de fora.</p></div>
+      <div class="rec"><svg viewBox="0 0 34 34" style="color:var(--blue)" aria-hidden="true"><path d="M14 6a8 8 0 1 0 0 16 8 8 0 0 0 0-16zM20 20l9 9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Aprofundar e perguntar</h3><p>Explore de novo só uma tela, campo a campo, com dados reais de teste. Pergunte sobre uma regra: a resposta usa só as evidências e cita a prova.</p></div>
+      <div class="rec"><svg viewBox="0 0 34 34" style="color:var(--blue)" aria-hidden="true"><path d="M12 9l-7 8 7 8M22 9l7 8-7 8M19 6l-4 22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Código do front-end</h3><p>Lê o JavaScript do próprio sistema e acha endpoints e regras que a navegação não alcançou. Guarda só o resumo e trechos curtos: o código não é copiado.</p></div>
+      <div class="rec"><svg viewBox="0 0 34 34" style="color:var(--blue)" aria-hidden="true"><path d="M6 8h10v18H6zM18 8h10v18H18z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 14h2M22 14h2M10 19h2M22 19h3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Comparar versões</h3><p>Compare a exploração de duas versões do sistema: telas, campos, regras, contratos e código que mudaram, e os requisitos aprovados que precisam ser revalidados.</p></div>
+      <div class="rec"><svg viewBox="0 0 34 34" style="color:var(--blue)" aria-hidden="true"><path d="M10 4v26M24 4v26M4 10h26M4 24h26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Telas no Figma</h3><p>Cada tela reconstruída com posição, cores e fonte medidas e o protótipo ligado pelo fluxo. Entra direto no TraceBed para casos de interface e usabilidade.</p></div>
     </div>
   </div>
 </section>
@@ -290,6 +296,8 @@ nav a[aria-current=page]{color:var(--blue)}
         <li>O login é seu: senhas não são gravadas</li>
         <li>Excluir, inativar, sair, estornar e enviar ficam bloqueados, e a lista é configurável</li>
         <li>Confirmações são sempre recusadas e o domínio do sistema é respeitado</li>
+        <li>Na captura de rede, nada é registrado durante o login, e senhas, tokens, cookies e dados pessoais das respostas são mascarados</li>
+        <li>Do código do front-end, só o resumo e trechos curtos são guardados: o código não é copiado</li>
         <li>Projetos, prints e documentos ficam no seu computador. A IA é opcional e usa a sua chave: quando ligada, o texto e os prints das telas vão para a API da Anthropic (Claude)</li>
         <li>Sem IA, a ferramenta funciona no modo heurístico, 100% rastreável</li>
       </ul>
@@ -311,11 +319,11 @@ nav a[aria-current=page]{color:var(--blue)}
 <section class="band cinza" id="tracebed">
   <div class="wrap">
     <h2>Do sistema legado aos testes</h2>
-    <p class="lead" style="margin-top:12px">O RetroSpec é uma ferramenta independente. Depois de aprovados, os documentos que ele gera servem de entrada para o TraceBed montar a documentação de testes.</p>
+    <p class="lead" style="margin-top:12px">O RetroSpec é uma ferramenta independente. Depois de aprovados, os documentos que ele gera servem de entrada para o TraceBed montar a documentação de testes. E as telas exportadas no formato do Figma entram direto em “Casos a partir do Figma”: no sistema de exemplo, 9 telas viraram 159 casos de interface e usabilidade.</p>
     <div class="liga">
       <div><img src="img/retrospec-icone.png" alt=""><b>RetroSpec explora</b><span>Telas, campos, mensagens e fluxos do sistema em homologação</span></div><i aria-hidden="true">→</i>
       <div><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#2E7D32"/><path d="M11 21l6 6 12-13" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg><b>O PO valida</b><span>Requisitos e diagramas aprovados viram a versão oficial</span></div><i aria-hidden="true">→</i>
-      <div><svg style="width:40px;height:40px" viewBox="0 0 56 56" aria-hidden="true"><defs><linearGradient id="gtb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b6ef5"/><stop offset="1" stop-color="#6d3df0"/></linearGradient></defs><rect width="56" height="56" rx="13" fill="url(#gtb)"/><path d="M12 38 C20 38 20 18 28 18 S36 34 44 22" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/><circle cx="12" cy="38" r="4" fill="#fff"/><circle cx="28" cy="18" r="4" fill="#fff"/><circle cx="44" cy="22" r="4" fill="#fff"/></svg><b>TraceBed testa</b><span>Plano, rastreabilidade, casos e dados de teste a partir dos requisitos</span></div>
+      <div><svg style="width:40px;height:40px" viewBox="0 0 56 56" aria-hidden="true"><defs><linearGradient id="gtb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b6ef5"/><stop offset="1" stop-color="#6d3df0"/></linearGradient></defs><rect width="56" height="56" rx="13" fill="url(#gtb)"/><path d="M12 38 C20 38 20 18 28 18 S36 34 44 22" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/><circle cx="12" cy="38" r="4" fill="#fff"/><circle cx="28" cy="18" r="4" fill="#fff"/><circle cx="44" cy="22" r="4" fill="#fff"/></svg><b>TraceBed testa</b><span>Plano, rastreabilidade, casos e dados de teste a partir dos requisitos, e casos de interface e usabilidade a partir das telas no Figma</span></div>
     </div>
     <p style="margin-top:20px"><a href="tracebed.html">Conhecer o TraceBed →</a></p>
   </div>
@@ -327,7 +335,7 @@ nav a[aria-current=page]{color:var(--blue)}
     <div class="passos">
       <div class="passo"><b>1</b><h3>Peça para participar do piloto</h3><p>Escreva por e-mail ou WhatsApp contando qual sistema legado você precisa documentar (web ou desktop Windows).</p></div>
       <div class="passo"><b>2</b><h3>Instale e aponte para a homologação</h3><p>Instale no Windows, informe o endereço ou o programa do sistema e a versão. Configure a chave de IA, se quiser usá-la.</p></div>
-      <div class="passo"><b>3</b><h3>Explore, valide e exporte</h3><p>Faça o login, deixe a IA explorar e valide requisitos e diagramas. Exporte a versão oficial em Word, PDF ou Excel.</p></div>
+      <div class="passo"><b>3</b><h3>Explore, valide e exporte</h3><p>Faça o login, deixe a IA explorar, aprofunde as telas com dúvida e valide requisitos e diagramas. Exporte a versão oficial em Word, PDF, Excel ou Figma.</p></div>
     </div>
     <p class="aviso-piloto">O RetroSpec está em fase piloto: os sistemas web já foram testados de ponta a ponta, e os sistemas desktop Windows estão em validação com casos reais.</p>
     <div class="acoes" style="margin-top:28px">
