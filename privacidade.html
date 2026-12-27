@@ -35,7 +35,7 @@
 <main id="conteudo-principal" tabindex="-1">
 <section class="band"><div class="texto">
 <h1>Política de privacidade</h1>
-<p class="data">Última atualização: 16/12/2026</p>
+<p class="data">Última atualização: 27/12/2026</p>
 <p>Esta política explica quais dados pessoais o site brf-qualityassurance.com.br, o TraceBed, o ScreenVouch e o RetroSpec tratam, para que e por quanto tempo, conforme a Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018).</p>
 <h2>Quem é a responsável</h2>
 <p>Bianca Rocha França (BRF Quality Assurance), Florianópolis/SC. Contato para qualquer assunto de privacidade: <a href="mailto:biancarfranca@gmail.com">biancarfranca@gmail.com</a>.</p>
@@ -44,7 +44,7 @@
 <li><b>Fontes:</b> o site carrega fontes do Google Fonts, e o Google pode receber o seu endereço IP nessa requisição.</li></ul>
 <h2>Dados tratados no TraceBed</h2>
 <ul><li><b>Conta:</b> nome, e-mail, senha (guardada só como hash), endereço IP e registro de atividade, usados para criar a conta, proteger o acesso e limitar tentativas abusivas.</li>
-<li><b>Documentos e projetos:</b> os documentos que você envia, o que o TraceBed gera a partir deles, os resultados de execução e as evidências. São cifrados (AES-256-GCM) antes de ir ao banco, com chave derivada de cada usuário, e só o dono do projeto os abre. O administrador do TraceBed não lê esse conteúdo.</li>
+<li><b>Documentos e projetos:</b> os documentos que você envia, o que o TraceBed gera a partir deles, os resultados de execução e as evidências. São cifrados (AES-256-GCM) antes de ir ao banco, com uma chave de cada usuário, derivada da chave do servidor. <strong>Quem acessa:</strong> quem criou o projeto, as pessoas convidadas para ele e quem tem o perfil de gerente, que vê todos os projetos do mesmo ambiente. O painel do administrador mostra contas e consumo e não abre projetos, mas é o administrador quem define os perfis. A responsável pelo TraceBed opera o servidor e guarda a chave de cifragem; por isso, tecnicamente, conseguiria acessar os dados, e só faz isso para suporte pedido por você.</li>
 <li><b>Integrações opcionais:</b> se você informar o token do Jira, ele é guardado cifrado e nunca volta para a tela.</li></ul>
 <h2>Dados tratados no ScreenVouch</h2>
 <p>O ScreenVouch é um aplicativo para Windows que roda no seu computador. As capturas, gravações e configurações ficam nele e não chegam até nós.</p>
@@ -68,7 +68,7 @@
 <p>Execução do serviço que você pediu (criar e usar a conta, receber uma demonstração) e, para segurança e prevenção de abuso, o legítimo interesse. Quando for preciso, pediremos o seu consentimento.</p>
 <h2>Por quanto tempo guardamos</h2>
 <ul><li>Pedidos de demonstração: enquanto durar a conversa comercial e, depois, só se você continuar em contato.</li>
-<li>Conta: enquanto ela estiver ativa. Projetos e evidências ficam até você excluí-los.</li>
+<li>Conta: enquanto ela estiver ativa. Projetos e evidências ficam até serem excluídos. O banco tem cópias de segurança diárias, e o que você excluiu pode continuar nas cópias mais recentes até elas serem substituídas. O registro de atividade é apagado depois de 365 dias.</li>
 <li>Licenças do ScreenVouch: enquanto a licença existir. Ao desativar um computador, o registro dele é removido do serviço de licenças.</li></ul>
 <h2>Com quem compartilhamos</h2>
 <p>Não vendemos dados. Os dados passam apenas por quem opera o serviço: a hospedagem do TraceBed (Fly.io), o serviço de e-mail usado nas mensagens da conta e a Anthropic, na geração descrita acima. No ScreenVouch, a chave e o código do computador passam pelo serviço de licenças (Keygen), e as imagens só vão ao ImgBB ou ao Imgur quando você gera um link. No RetroSpec, nada é compartilhado conosco; com a IA ligada, os dados das telas vão do seu computador para a Anthropic, pela sua conta.</p>

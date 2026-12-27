@@ -334,8 +334,8 @@ nav a[aria-current=page]{color:var(--blue)}
     <h2>Seus documentos</h2>
     <p class="lead" style="margin-top:12px">Requisitos de uma empresa são sensíveis. Estas são as respostas diretas sobre como o TraceBed trata os seus.</p>
     <div class="q4">
-      <div><h3>Quem pode ver os meus documentos?</h3><p>Só você. Cada usuário só abre os próprios projetos, e o administrador do TraceBed não lê o conteúdo deles.</p></div>
-      <div><h3>Como eles ficam guardados?</h3><p>O texto, os resultados, o nome do projeto e as evidências são cifrados (AES-256-GCM) antes de ir para o banco, com uma chave derivada de cada usuário.</p></div>
+      <div><h3>Quem pode ver os meus documentos?</h3><p>Você e as pessoas que você convidar para o projeto. Quem tem o perfil de gerente vê todos os projetos do mesmo ambiente. O painel do administrador não abre projetos, mas quem opera o servidor guarda a chave de cifragem e, tecnicamente, conseguiria acessar os dados. Isso só é feito para suporte pedido por você.</p></div>
+      <div><h3>Como eles ficam guardados?</h3><p>O texto, os resultados, o nome do projeto e as evidências são cifrados (AES-256-GCM) antes de ir para o banco. Cada usuário tem uma chave própria, derivada da chave do servidor. A cifragem protege uma cópia do banco que caia em mãos erradas sem a chave do servidor.</p></div>
       <div><h3>Eles vão para uma IA?</h3><p>Sim. Na hora de gerar, o texto dos documentos é enviado à API da Anthropic (Claude). Antes do envio, o TraceBed troca CPF, CNPJ, e-mail, telefone e cartão por marcadores (você pode desligar). Envie só documentos que a sua empresa autorizou, ou teste antes com o projeto fictício da demonstração.</p></div>
       <div><h3>Posso apagar?</h3><p>Sim. Excluir um projeto apaga também as evidências dele. Para apagar a conta e todos os seus dados, peça por e-mail.</p></div>
     </div>
