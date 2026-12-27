@@ -1,6 +1,6 @@
 /* componentes novos: botão do topo, faixa "o que gera", antes e depois, funcionalidades, documentos, formulário, páginas de texto */
 nav{align-items:center}
-nav a.btn-topo{background:var(--blue);color:light-dark(#fff,#0d1322);padding:8px 16px;border-radius:9px;font-weight:700;font-size:14.5px}
+nav a.btn-topo{background:var(--btn);color:light-dark(#fff,#0d1322);padding:8px 16px;border-radius:9px;font-weight:700;font-size:14.5px}
 nav a.btn-topo:hover{color:light-dark(#fff,#0d1322);filter:brightness(1.1)}
 .hero-tb h1{max-width:18em}
 .hero-tb .acoes{margin-top:26px}

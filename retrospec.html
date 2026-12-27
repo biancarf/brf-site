@@ -27,7 +27,7 @@
    COLOUR branco, tinta #121a2e, azul da marca #3b6ef5, violeta #6d3df0 de apoio, faixa noturna #141d33 do app
    TYPE   Figtree 800 nos títulos + Figtree no texto
    LAYOUT título no alto, janela do app em largura total abaixo; no celular: título, app, botões */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1322);--ink:light-dark(#121a2e,#e8ecf6);--soft:light-dark(#566079,#a3adc4);--line:light-dark(#e2e6ef,#232c43);--panel:light-dark(#f4f6fb,#151d31);--blue:light-dark(#3b6ef5,#6d93ff);--violet:light-dark(#6d3df0,#9b7bff);--night:#141d33;--ok:light-dark(#15803d,#4ade80)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1322);--ink:light-dark(#121a2e,#e8ecf6);--soft:light-dark(#566079,#a3adc4);--line:light-dark(#e2e6ef,#232c43);--panel:light-dark(#f4f6fb,#151d31);--blue:light-dark(#3b6ef5,#6d93ff);--btn:light-dark(#2b5de4,#6d93ff);--violet:light-dark(#6d3df0,#9b7bff);--night:#141d33;--ok:light-dark(#15803d,#4ade80)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -46,7 +46,7 @@ p{margin:0}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:10px;font-weight:700;text-decoration:none;border:1.5px solid var(--blue);transition:transform .15s}
 .btn:hover{transform:translateY(-1px)}
 .btn:focus-visible,a:focus-visible{outline:3px solid var(--violet);outline-offset:3px}
-.btn.cheio{background:var(--blue);color:light-dark(#fff,#0d1322)}
+.btn.cheio{background:var(--btn);border-color:var(--btn);color:light-dark(#fff,#0d1322)}
 .btn.vazio{color:var(--blue);background:transparent}
 .acoes{display:flex;flex-wrap:wrap;gap:12px}
 /* topo */
@@ -129,7 +129,7 @@ nav a:hover{color:var(--blue)}
 .tb{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
 .fluxo{display:grid;gap:10px}
 .fluxo div{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-weight:600}
-.fluxo div span{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--violet);color:#fff;font-weight:800}
+.fluxo div span{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--violet);color:light-dark(#fff,#0d1322);font-weight:800}
 .fluxo .seta{background:none;border:0;padding:0 0 0 22px;color:var(--soft);font-weight:500;font-size:14px}
 .destaque{border:1px solid var(--line);padding:12px 16px;background:var(--panel);border-radius:10px;margin-top:18px}
 /* sobre e contato */
