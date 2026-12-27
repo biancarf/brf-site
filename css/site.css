@@ -157,3 +157,6 @@ nav a[aria-current=page]{color:var(--blue)}
 .sistemas span{color:var(--soft);font-size:15.5px}
 @media(max-width:760px){.home-cards,.chamada,.sistemas,.prints{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){.hcard{transition:none}}
+
+/* atalho de teclado: escondido até receber o foco */
+.skip{position:fixed;left:12px;top:-60px;z-index:1000;padding:10px 16px;background:#111;color:#fff;font-weight:600;text-decoration:none}.skip:focus{top:0}
